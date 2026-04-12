@@ -188,3 +188,14 @@ directory **must** be read to determine:
 After reading the schema, use `usecols` in `pd.read_excel()` to load only the
 columns needed for the study. The total data corpus is 901 MB across 38 Excel
 files with 7,312 columns; loading everything is wasteful and error-prone.
+
+### Range Notation in Schema Files
+
+Some schema files use compact range notation for variable families, e.g.,
+`**CCSR1X-3X**` to mean `CCSR1X`, `CCSR2X`, `CCSR3X`. When extracting column
+names from the schema, you **must** expand such ranges into individual column
+names. A regex that matches only `\w+` will stop at the `-` and miss the range.
+
+If schema-based `usecols` filtering excludes a column that should exist, the
+result is a false-negative validation finding. When in doubt, load the file
+without `usecols` filtering and validate against the actual column list.

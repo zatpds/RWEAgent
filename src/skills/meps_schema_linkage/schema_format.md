@@ -131,4 +131,4 @@ When reading a schema for data loading:
 
 For the high cholesterol treatment patterns study, the minimum variables
 needed per category are listed in the main SKILL.md's category table and in
-`src/method_contract/constraints.md` section 5.
+the method contract (`src/method_contract/constraints.md` section 5).

@@ -1,0 +1,773 @@
+variable,category,year,description,source_file,full_path,is_key_variable,method_contract_role
+DUPERSID,Medical Conditions,2022,Sample Person ID,H241,data/1 Medical Conditions/H241/schema.txt,True,"Person identifier, primary join key across all files"
+CONDN,Medical Conditions,2022,Condition Number,H241,data/1 Medical Conditions/H241/schema.txt,False,
+CONDIDX,Medical Conditions,2022,Condition ID,H241,data/1 Medical Conditions/H241/schema.txt,True,"Condition identifier, links Conditions to Link file"
+PANEL,Medical Conditions,2022,Panel Number,H241,data/1 Medical Conditions/H241/schema.txt,False,
+ICD10CDX,Medical Conditions,2022,ICD-10-CM Code,H241,data/1 Medical Conditions/H241/schema.txt,True,ICD-10 diagnostic code
+AGEDIAG,Medical Conditions,2022,Age When Diagnosed,H241,data/1 Medical Conditions/H241/schema.txt,False,
+INJURY,Medical Conditions,2022,Injury Flag,H241,data/1 Medical Conditions/H241/schema.txt,False,
+ACCDNWRK,Medical Conditions,2022,Work-related Injury,H241,data/1 Medical Conditions/H241/schema.txt,False,
+CONDRN,Medical Conditions,2022,Condition Round Number,H241,data/1 Medical Conditions/H241/schema.txt,False,
+OBCOND,Medical Conditions,2022,Office-Based Events,H241,data/1 Medical Conditions/H241/schema.txt,False,
+OPCOND,Medical Conditions,2022,Outpatient Events,H241,data/1 Medical Conditions/H241/schema.txt,False,
+HHCOND,Medical Conditions,2022,Home Health Events,H241,data/1 Medical Conditions/H241/schema.txt,False,
+IPCOND,Medical Conditions,2022,Inpatient Events,H241,data/1 Medical Conditions/H241/schema.txt,False,
+ERCOND,Medical Conditions,2022,ER Events,H241,data/1 Medical Conditions/H241/schema.txt,False,
+RXCOND,Medical Conditions,2022,Prescribed Medicines,H241,data/1 Medical Conditions/H241/schema.txt,False,
+PERWT22F,Medical Conditions,2022,Final Person Weight,H241,data/1 Medical Conditions/H241/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Medical Conditions,2022,Variance Stratum,H241,data/1 Medical Conditions/H241/schema.txt,True,Variance estimation stratum
+VARPSU,Medical Conditions,2022,Variance PSU,H241,data/1 Medical Conditions/H241/schema.txt,True,Variance estimation PSU
+DUPERSID,Medical Conditions,2019,Sample Person ID,H214,data/1 Medical Conditions/H214/schema.txt,True,"Person identifier, primary join key across all files"
+CONDN,Medical Conditions,2019,Condition Number,H214,data/1 Medical Conditions/H214/schema.txt,False,
+CONDIDX,Medical Conditions,2019,Condition ID,H214,data/1 Medical Conditions/H214/schema.txt,True,"Condition identifier, links Conditions to Link file"
+PANEL,Medical Conditions,2019,Panel Number,H214,data/1 Medical Conditions/H214/schema.txt,False,
+ICD10CDX,Medical Conditions,2019,ICD-10-CM Code,H214,data/1 Medical Conditions/H214/schema.txt,True,ICD-10 diagnostic code
+AGEDIAG,Medical Conditions,2019,Age When Diagnosed,H214,data/1 Medical Conditions/H214/schema.txt,False,
+INJURY,Medical Conditions,2019,Injury Flag,H214,data/1 Medical Conditions/H214/schema.txt,False,
+ACCDNWRK,Medical Conditions,2019,Work-related Injury,H214,data/1 Medical Conditions/H214/schema.txt,False,
+CONDRN,Medical Conditions,2019,Condition Round Number,H214,data/1 Medical Conditions/H214/schema.txt,False,
+OBNUM,Medical Conditions,2019,Office-Based Events,H214,data/1 Medical Conditions/H214/schema.txt,False,
+OPNUM,Medical Conditions,2019,Outpatient Events,H214,data/1 Medical Conditions/H214/schema.txt,False,
+HHNUM,Medical Conditions,2019,Home Health Events,H214,data/1 Medical Conditions/H214/schema.txt,False,
+IPNUM,Medical Conditions,2019,Inpatient Events,H214,data/1 Medical Conditions/H214/schema.txt,False,
+ERNUM,Medical Conditions,2019,ER Events,H214,data/1 Medical Conditions/H214/schema.txt,False,
+RXNUM,Medical Conditions,2019,Prescribed Medicines,H214,data/1 Medical Conditions/H214/schema.txt,False,
+PERWT19F,Medical Conditions,2019,Final Person Weight,H214,data/1 Medical Conditions/H214/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Medical Conditions,2019,Variance Stratum,H214,data/1 Medical Conditions/H214/schema.txt,True,Variance estimation stratum
+VARPSU,Medical Conditions,2019,Variance PSU,H214,data/1 Medical Conditions/H214/schema.txt,True,Variance estimation PSU
+DUPERSID,Medical Conditions,2018,Sample Person ID,H207,data/1 Medical Conditions/H207/schema.txt,True,"Person identifier, primary join key across all files"
+CONDN,Medical Conditions,2018,Condition Number,H207,data/1 Medical Conditions/H207/schema.txt,False,
+CONDIDX,Medical Conditions,2018,Condition ID,H207,data/1 Medical Conditions/H207/schema.txt,True,"Condition identifier, links Conditions to Link file"
+PANEL,Medical Conditions,2018,Panel Number,H207,data/1 Medical Conditions/H207/schema.txt,False,
+ICD10CDX,Medical Conditions,2018,ICD-10-CM Code,H207,data/1 Medical Conditions/H207/schema.txt,True,ICD-10 diagnostic code
+AGEDIAG,Medical Conditions,2018,Age When Diagnosed,H207,data/1 Medical Conditions/H207/schema.txt,False,
+INJURY,Medical Conditions,2018,Injury Flag,H207,data/1 Medical Conditions/H207/schema.txt,False,
+ACCDNWRK,Medical Conditions,2018,Work-related Injury,H207,data/1 Medical Conditions/H207/schema.txt,False,
+CONDRN,Medical Conditions,2018,Condition Round Number,H207,data/1 Medical Conditions/H207/schema.txt,False,
+OBNUM,Medical Conditions,2018,Office-Based Events,H207,data/1 Medical Conditions/H207/schema.txt,False,
+OPNUM,Medical Conditions,2018,Outpatient Events,H207,data/1 Medical Conditions/H207/schema.txt,False,
+HHNUM,Medical Conditions,2018,Home Health Events,H207,data/1 Medical Conditions/H207/schema.txt,False,
+IPNUM,Medical Conditions,2018,Inpatient Events,H207,data/1 Medical Conditions/H207/schema.txt,False,
+ERNUM,Medical Conditions,2018,ER Events,H207,data/1 Medical Conditions/H207/schema.txt,False,
+RXNUM,Medical Conditions,2018,Prescribed Medicines,H207,data/1 Medical Conditions/H207/schema.txt,False,
+PERWT18F,Medical Conditions,2018,Final Person Weight,H207,data/1 Medical Conditions/H207/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Medical Conditions,2018,Variance Stratum,H207,data/1 Medical Conditions/H207/schema.txt,True,Variance estimation stratum
+VARPSU,Medical Conditions,2018,Variance PSU,H207,data/1 Medical Conditions/H207/schema.txt,True,Variance estimation PSU
+DUPERSID,Medical Conditions,2021,Sample Person ID,H231,data/1 Medical Conditions/H231/schema.txt,True,"Person identifier, primary join key across all files"
+CONDN,Medical Conditions,2021,Condition Number,H231,data/1 Medical Conditions/H231/schema.txt,False,
+CONDIDX,Medical Conditions,2021,Condition ID,H231,data/1 Medical Conditions/H231/schema.txt,True,"Condition identifier, links Conditions to Link file"
+PANEL,Medical Conditions,2021,Panel Number,H231,data/1 Medical Conditions/H231/schema.txt,False,
+ICD10CDX,Medical Conditions,2021,ICD-10-CM Code,H231,data/1 Medical Conditions/H231/schema.txt,True,ICD-10 diagnostic code
+AGEDIAG,Medical Conditions,2021,Age When Diagnosed,H231,data/1 Medical Conditions/H231/schema.txt,False,
+INJURY,Medical Conditions,2021,Injury Flag,H231,data/1 Medical Conditions/H231/schema.txt,False,
+ACCDNWRK,Medical Conditions,2021,Work-related Injury,H231,data/1 Medical Conditions/H231/schema.txt,False,
+CONDRN,Medical Conditions,2021,Condition Round Number,H231,data/1 Medical Conditions/H231/schema.txt,False,
+OBCOND,Medical Conditions,2021,Office-Based Events,H231,data/1 Medical Conditions/H231/schema.txt,False,
+OPCOND,Medical Conditions,2021,Outpatient Events,H231,data/1 Medical Conditions/H231/schema.txt,False,
+HHCOND,Medical Conditions,2021,Home Health Events,H231,data/1 Medical Conditions/H231/schema.txt,False,
+IPCOND,Medical Conditions,2021,Inpatient Events,H231,data/1 Medical Conditions/H231/schema.txt,False,
+ERCOND,Medical Conditions,2021,ER Events,H231,data/1 Medical Conditions/H231/schema.txt,False,
+RXCOND,Medical Conditions,2021,Prescribed Medicines,H231,data/1 Medical Conditions/H231/schema.txt,False,
+PERWT21F,Medical Conditions,2021,Final Person Weight,H231,data/1 Medical Conditions/H231/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Medical Conditions,2021,Variance Stratum,H231,data/1 Medical Conditions/H231/schema.txt,True,Variance estimation stratum
+VARPSU,Medical Conditions,2021,Variance PSU,H231,data/1 Medical Conditions/H231/schema.txt,True,Variance estimation PSU
+DUPERSID,Condition-Event Link,2022,Sample Person ID,H239I,data/2 Condition-Event Link/H239I/schema.txt,True,"Person identifier, primary join key across all files"
+CONDIDX,Condition-Event Link,2022,Condition ID,H239I,data/2 Condition-Event Link/H239I/schema.txt,True,"Condition identifier, links Conditions to Link file"
+EVNTIDX,Condition-Event Link,2022,Event ID,H239I,data/2 Condition-Event Link/H239I/schema.txt,True,"Event identifier, links Link file to Event files"
+CLNKIDX,Condition-Event Link,2022,Condition-Event Link ID,H239I,data/2 Condition-Event Link/H239I/schema.txt,False,
+EVENTYPE,Condition-Event Link,2022,Event Type,H239I,data/2 Condition-Event Link/H239I/schema.txt,True,"Event type code (1=office, 2=outpatient, 3=ER, 4=inpatient, 7=home health, 8=meds)"
+PANEL,Condition-Event Link,2022,Panel Number,H239I,data/2 Condition-Event Link/H239I/schema.txt,False,
+INAPPLICABLE,Condition-Event Link,2022,不适用。通常由于问卷逻辑跳过。,H239I,data/2 Condition-Event Link/H239I/schema.txt,False,
+REFUSED,Condition-Event Link,2022,受访者拒绝回答。,H239I,data/2 Condition-Event Link/H239I/schema.txt,False,
+DUPERSID,Condition-Event Link,2018,Sample Person ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,True,"Person identifier, primary join key across all files"
+CONDIDX,Condition-Event Link,2018,Condition ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,True,"Condition identifier, links Conditions to Link file"
+EVNTIDX,Condition-Event Link,2018,Event ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,True,"Event identifier, links Link file to Event files"
+CLNKIDX,Condition-Event Link,2018,Condition-Event Link ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,False,
+EVENTYPE,Condition-Event Link,2018,Event Type,H206I,data/2 Condition-Event Link/H206I/schema.txt,True,"Event type code (1=office, 2=outpatient, 3=ER, 4=inpatient, 7=home health, 8=meds)"
+PANEL,Condition-Event Link,2018,Panel Number,H206I,data/2 Condition-Event Link/H206I/schema.txt,False,
+RXLKIDX,Condition-Event Link,2018,Rx-Event Link ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,False,
+LINKIDX,Condition-Event Link,2018,Prescribed Medicine ID,H206I,data/2 Condition-Event Link/H206I/schema.txt,True,"Link identifier, specifically for medication linkage"
+INAPPLICABLE,Condition-Event Link,2018,不适用。,H206I,data/2 Condition-Event Link/H206I/schema.txt,False,
+DUPERSID,Condition-Event Link,2021,Sample Person ID,H229I,data/2 Condition-Event Link/H229I/schema.txt,True,"Person identifier, primary join key across all files"
+CONDIDX,Condition-Event Link,2021,Condition ID,H229I,data/2 Condition-Event Link/H229I/schema.txt,True,"Condition identifier, links Conditions to Link file"
+EVNTIDX,Condition-Event Link,2021,Event ID,H229I,data/2 Condition-Event Link/H229I/schema.txt,True,"Event identifier, links Link file to Event files"
+CLNKIDX,Condition-Event Link,2021,Condition-Event Link ID,H229I,data/2 Condition-Event Link/H229I/schema.txt,False,
+EVENTYPE,Condition-Event Link,2021,Event Type,H229I,data/2 Condition-Event Link/H229I/schema.txt,True,"Event type code (1=office, 2=outpatient, 3=ER, 4=inpatient, 7=home health, 8=meds)"
+PANEL,Condition-Event Link,2021,Panel Number,H229I,data/2 Condition-Event Link/H229I/schema.txt,False,
+DUPERSID,Condition-Event Link,2019,Sample Person ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,True,"Person identifier, primary join key across all files"
+CONDIDX,Condition-Event Link,2019,Condition ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,True,"Condition identifier, links Conditions to Link file"
+EVNTIDX,Condition-Event Link,2019,Event ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,True,"Event identifier, links Link file to Event files"
+CLNKIDX,Condition-Event Link,2019,Condition-Event Link ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,False,
+EVENTYPE,Condition-Event Link,2019,Event Type,H213I,data/2 Condition-Event Link/H213I/schema.txt,True,"Event type code (1=office, 2=outpatient, 3=ER, 4=inpatient, 7=home health, 8=meds)"
+PANEL,Condition-Event Link,2019,Panel Number,H213I,data/2 Condition-Event Link/H213I/schema.txt,False,
+RXLKIDX,Condition-Event Link,2019,Rx-Event Link ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,False,
+LINKIDX,Condition-Event Link,2019,Prescribed Medicine ID,H213I,data/2 Condition-Event Link/H213I/schema.txt,True,"Link identifier, specifically for medication linkage"
+DUPERSID,Office-Based Visits,2022,Sample Person ID,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Office-Based Visits,2022,Event ID,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Office-Based Visits,2022,Event Round Number,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+PANEL,Office-Based Visits,2022,Panel Number,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+FFEEIDX,Office-Based Visits,2022,Flat Fee ID,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBDATEYR,Office-Based Visits,2022,Event Date - Year,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBDATEMM,Office-Based Visits,2022,Event Date - Month,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+SEEDOC_M18,Office-Based Visits,2022,Did P talk to MD,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+DRSPLTY_M18,Office-Based Visits,2022,MVIS doctor's specialty,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+MEDPTYPE_M18,Office-Based Visits,2022,Type of health prof,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+VSTCTGRY,Office-Based Visits,2022,Category of care,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+VSTRELCN_M18,Office-Based Visits,2022,Visit related to spec cond,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+TELEHEALTHFLAG,Office-Based Visits,2022,Telehealth event flag,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+VISITTYPE,Office-Based Visits,2022,Type of telehealth visit,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+LABTEST_M18,Office-Based Visits,2022,Lab test,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+SONOGRAM_M18,Office-Based Visits,2022,Sonogram or ultrsd,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+XRAYS_M18,Office-Based Visits,2022,X-rays,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+SURGPROC,Office-Based Visits,2022,Surgical procedure,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+MEDPRESC,Office-Based Visits,2022,Medicine prescribed,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBSF22X,Office-Based Visits,2022,"Amount paid, self/family",H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBMR22X,Office-Based Visits,2022,"Amount paid, Medicare",H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBMD22X,Office-Based Visits,2022,"Amount paid, Medicaid",H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBPV22X,Office-Based Visits,2022,"Amount paid, private insurance",H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBXP22X,Office-Based Visits,2022,Sum of payments,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+OBTC22X,Office-Based Visits,2022,Total charge,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+IMPFLAG,Office-Based Visits,2022,Imputation status,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,False,
+PERWT22F,Office-Based Visits,2022,Final Person Weight,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Office-Based Visits,2022,Variance Stratum,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,True,Variance estimation stratum
+VARPSU,Office-Based Visits,2022,Variance PSU,H239G,data/3 Office-Based Medical Provider Visits/H239G/schema.txt,True,Variance estimation PSU
+DUPERSID,Office-Based Visits,2021,Sample Person ID,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Office-Based Visits,2021,Event ID,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Office-Based Visits,2021,Event Round Number,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+PANEL,Office-Based Visits,2021,Panel Number,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+FFEEIDX,Office-Based Visits,2021,Flat Fee ID,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBDATEYR,Office-Based Visits,2021,Event Date - Year,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBDATEMM,Office-Based Visits,2021,Event Date - Month,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+SEEDOC_M18,Office-Based Visits,2021,Did P talk to MD,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+DRSPLTY_M18,Office-Based Visits,2021,MVIS doctor's specialty,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+MEDPTYPE_M18,Office-Based Visits,2021,Type of health prof,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+VSTCTGRY,Office-Based Visits,2021,Category of care,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+VSTRELCN_M18,Office-Based Visits,2021,Visit related to spec cond,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+TELEHEALTHFLAG,Office-Based Visits,2021,Telehealth event flag,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+VISITTYPE,Office-Based Visits,2021,Type of telehealth visit,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+LABTEST_M18,Office-Based Visits,2021,Lab test,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+SONOGRAM_M18,Office-Based Visits,2021,Sonogram or ultrsd,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+XRAYS_M18,Office-Based Visits,2021,X-rays,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+MRI_M18,Office-Based Visits,2021,MRI or CAT scan,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+EKG_M18,Office-Based Visits,2021,"EKG, EEG or ECG",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+RCVVAC_M18,Office-Based Visits,2021,Vaccination,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+SURGPROC,Office-Based Visits,2021,Surgical procedure,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+MEDPRESC,Office-Based Visits,2021,Medicine prescribed,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBSF21X,Office-Based Visits,2021,"Amount paid, self/family",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBMR21X,Office-Based Visits,2021,"Amount paid, Medicare",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBMD21X,Office-Based Visits,2021,"Amount paid, Medicaid",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBPV21X,Office-Based Visits,2021,"Amount paid, private insurance",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBVA21X,Office-Based Visits,2021,"Amount paid, Veterans/CHAMPVA",H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBXP21X,Office-Based Visits,2021,Sum of payments,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+OBTC21X,Office-Based Visits,2021,Total charge,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+IMPFLAG,Office-Based Visits,2021,Imputation status,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,False,
+PERWT21F,Office-Based Visits,2021,Final Person Weight,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Office-Based Visits,2021,Variance Stratum,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,True,Variance estimation stratum
+VARPSU,Office-Based Visits,2021,Variance PSU,H229G,data/3 Office-Based Medical Provider Visits/H229G/schema.txt,True,Variance estimation PSU
+DUPERSID,Office-Based Visits,2018,Sample Person ID,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Office-Based Visits,2018,Event ID,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Office-Based Visits,2018,Event Round Number,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+PANEL,Office-Based Visits,2018,Panel Number,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+FFEEIDX,Office-Based Visits,2018,Flat Fee ID,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBDATEYR,Office-Based Visits,2018,Event Date - Year,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBDATEMM,Office-Based Visits,2018,Event Date - Month,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+SEEDOC_M18,Office-Based Visits,2018,Did P talk to MD,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+DRSPLTY_M18,Office-Based Visits,2018,MVIS doctor's specialty,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+MEDPTYPE_M18,Office-Based Visits,2018,Type of health prof,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+VSTCTGRY,Office-Based Visits,2018,Category of care,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+VSTRELCN_M18,Office-Based Visits,2018,Visit related to spec cond,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+LABTEST_M18,Office-Based Visits,2018,Lab test,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+SONOGRAM_M18,Office-Based Visits,2018,Sonogram or ultrsd,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+XRAYS_M18,Office-Based Visits,2018,X-rays,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+MRI_M18,Office-Based Visits,2018,MRI or CAT scan,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+EKG_M18,Office-Based Visits,2018,"EKG, EEG or ECG",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+RCVVAC_M18,Office-Based Visits,2018,Vaccination,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+SURGPROC,Office-Based Visits,2018,Surgical procedure,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+MEDPRESC,Office-Based Visits,2018,Medicine prescribed,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBSF18X,Office-Based Visits,2018,"Amount paid, self/family",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBMR18X,Office-Based Visits,2018,"Amount paid, Medicare",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBMD18X,Office-Based Visits,2018,"Amount paid, Medicaid",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBPV18X,Office-Based Visits,2018,"Amount paid, private insurance",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBVA18X,Office-Based Visits,2018,"Amount paid, Veterans/CHAMPVA",H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBXP18X,Office-Based Visits,2018,Sum of payments,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+OBTC18X,Office-Based Visits,2018,Total charge,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+IMPFLAG,Office-Based Visits,2018,Imputation status,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,False,
+PERWT18F,Office-Based Visits,2018,Expenditure file person weight,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Office-Based Visits,2018,Variance estimation stratum,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,True,Variance estimation stratum
+VARPSU,Office-Based Visits,2018,Variance estimation PSU,H206G,data/3 Office-Based Medical Provider Visits/H206G/schema.txt,True,Variance estimation PSU
+DUPERSID,Office-Based Visits,2019,Sample Person ID,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Office-Based Visits,2019,Event ID,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Office-Based Visits,2019,Event Round Number,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+PANEL,Office-Based Visits,2019,Panel Number,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+FFEEIDX,Office-Based Visits,2019,Flat Fee ID,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBDATEYR,Office-Based Visits,2019,Event Date - Year,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBDATEMM,Office-Based Visits,2019,Event Date - Month,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+SEEDOC_M18,Office-Based Visits,2019,Did P talk to MD,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+DRSPLTY_M18,Office-Based Visits,2019,MVIS doctor's specialty,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+MEDPTYPE_M18,Office-Based Visits,2019,Type of health prof,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+VSTCTGRY,Office-Based Visits,2019,Category of care,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+VSTRELCN_M18,Office-Based Visits,2019,Visit related to spec cond,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+LABTEST_M18,Office-Based Visits,2019,Lab test,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+SONOGRAM_M18,Office-Based Visits,2019,Sonogram or ultrsd,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+XRAYS_M18,Office-Based Visits,2019,X-rays,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+MRI_M18,Office-Based Visits,2019,MRI or CAT scan,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+EKG_M18,Office-Based Visits,2019,"EKG, EEG or ECG",H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+RCVVAC_M18,Office-Based Visits,2019,Vaccination,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+SURGPROC,Office-Based Visits,2019,Surgical procedure,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+MEDPRESC,Office-Based Visits,2019,Medicine prescribed,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBSF19X,Office-Based Visits,2019,"Amount paid, self/family",H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBMR19X,Office-Based Visits,2019,"Amount paid, Medicare",H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBMD19X,Office-Based Visits,2019,"Amount paid, Medicaid",H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBPV19X,Office-Based Visits,2019,"Amount paid, private ins",H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBXP19X,Office-Based Visits,2019,Sum of payments,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+OBTC19X,Office-Based Visits,2019,Total charge,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+IMPFLAG,Office-Based Visits,2019,Imputation status,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,False,
+PERWT19F,Office-Based Visits,2019,Expenditure file person weight,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Office-Based Visits,2019,Variance estimation stratum,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,True,Variance estimation stratum
+VARPSU,Office-Based Visits,2019,Variance estimation PSU,H213G,data/3 Office-Based Medical Provider Visits/H213G/schema.txt,True,Variance estimation PSU
+DUPERSID,Outpatient Visits,2022,Sample Person ID,H239F,data/4 Outpatient Visits/H239F/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Outpatient Visits,2022,Event ID,H239F,data/4 Outpatient Visits/H239F/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Outpatient Visits,2022,Event Round Number,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+PANEL,Outpatient Visits,2022,Panel Number,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+FFEEIDX,Outpatient Visits,2022,Flat Fee ID,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPDATEYR,Outpatient Visits,2022,Event date - year,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPDATEMM,Outpatient Visits,2022,Event date - month,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+TELEHEALTHFLAG,Outpatient Visits,2022,Is this a telehealth event,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+VISITTYPE,Outpatient Visits,2022,Type of telehealth visit,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+SEEDOC_M18,Outpatient Visits,2022,Did person talk to MD,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+DRSPLTY_M18,Outpatient Visits,2022,OPAT doctor's specialty,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+VSTCTGRY,Outpatient Visits,2022,Category of care,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+VSTRELCN_M18,Outpatient Visits,2022,Visit related to spec cond,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+LABTEST_M18,Outpatient Visits,2022,Lab tests,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+SONOGRAM_M18,Outpatient Visits,2022,Sonogram or ultrasound,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+XRAYS_M18,Outpatient Visits,2022,X-rays,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+MRI_M18,Outpatient Visits,2022,MRI/Catscan,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+EKG_M18,Outpatient Visits,2022,"EKG, EEG or ECG",H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+SURGPROC,Outpatient Visits,2022,Surgical procedure,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+MEDPRESC,Outpatient Visits,2022,Medicine prescribed,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPXP22X,Outpatient Visits,2022,Total Expenditure,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPTC22X,Outpatient Visits,2022,Total Charge,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPFXP22X,Outpatient Visits,2022,Total Facility Exp,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPDXP22X,Outpatient Visits,2022,Total Doctor Exp,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPFSF22X,Outpatient Visits,2022,Facility: Self/Family,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPFMR22X,Outpatient Visits,2022,Facility: Medicare,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+OPDSF22X,Outpatient Visits,2022,Doctor: Self/Family,H239F,data/4 Outpatient Visits/H239F/schema.txt,False,
+PERWT22F,Outpatient Visits,2022,Final Person Weight,H239F,data/4 Outpatient Visits/H239F/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Outpatient Visits,2022,Variance Stratum,H239F,data/4 Outpatient Visits/H239F/schema.txt,True,Variance estimation stratum
+VARPSU,Outpatient Visits,2022,Variance PSU,H239F,data/4 Outpatient Visits/H239F/schema.txt,True,Variance estimation PSU
+DUPERSID,Outpatient Visits,2018,Sample Person ID,H206F,data/4 Outpatient Visits/H206F/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Outpatient Visits,2018,Event ID,H206F,data/4 Outpatient Visits/H206F/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Outpatient Visits,2018,Event Round Number,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+PANEL,Outpatient Visits,2018,Panel Number,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+FFEEIDX,Outpatient Visits,2018,Flat Fee ID,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPDATEYR,Outpatient Visits,2018,Event date - year,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPDATEMM,Outpatient Visits,2018,Event date - month,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+SEEDOC_M18,Outpatient Visits,2018,Did person talk to MD,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+DRSPLTY_M18,Outpatient Visits,2018,OPAT doctor's specialty,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+MEDPTYPE_M18,Outpatient Visits,2018,Type of medical person,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+VSTCTGRY,Outpatient Visits,2018,Category of care,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+VSTRELCN_M18,Outpatient Visits,2018,Visit related to spec cond,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+LABTEST_M18,Outpatient Visits,2018,Lab tests,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+SONOGRAM_M18,Outpatient Visits,2018,Sonogram or ultrasound,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+XRAYS_M18,Outpatient Visits,2018,X-rays,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+MRI_M18,Outpatient Visits,2018,MRI/Catscan,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+EKG_M18,Outpatient Visits,2018,"EKG, EEG or ECG",H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+RCVVAC_M18,Outpatient Visits,2018,Received vaccination,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+SURGPROC,Outpatient Visits,2018,Surgical procedure,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+MEDPRESC,Outpatient Visits,2018,Medicine prescribed,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPXP18X,Outpatient Visits,2018,Total Expenditure,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPTC18X,Outpatient Visits,2018,Total Charge,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPFXP18X,Outpatient Visits,2018,Total Facility Exp,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPDXP18X,Outpatient Visits,2018,Total Doctor Exp,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPFSF18X,Outpatient Visits,2018,Facility: Self/Family,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPFMR18X,Outpatient Visits,2018,Facility: Medicare,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+OPDSF18X,Outpatient Visits,2018,Doctor: Self/Family,H206F,data/4 Outpatient Visits/H206F/schema.txt,False,
+PERWT18F,Outpatient Visits,2018,Expenditure file person weight,H206F,data/4 Outpatient Visits/H206F/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Outpatient Visits,2018,Variance estimation stratum,H206F,data/4 Outpatient Visits/H206F/schema.txt,True,Variance estimation stratum
+VARPSU,Outpatient Visits,2018,Variance estimation PSU,H206F,data/4 Outpatient Visits/H206F/schema.txt,True,Variance estimation PSU
+DUPERSID,Outpatient Visits,2021,Sample Person ID,H229F,data/4 Outpatient Visits/H229F/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Outpatient Visits,2021,Event ID,H229F,data/4 Outpatient Visits/H229F/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Outpatient Visits,2021,Event Round Number,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+PANEL,Outpatient Visits,2021,Panel Number,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+FFEEIDX,Outpatient Visits,2021,Flat Fee ID,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPDATEYR,Outpatient Visits,2021,Event date - year,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPDATEMM,Outpatient Visits,2021,Event date - month,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+TELEHEALTHFLAG,Outpatient Visits,2021,Telehealth event,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+VISITTYPE,Outpatient Visits,2021,Type of telehealth visit,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+SEEDOC_M18,Outpatient Visits,2021,Did person talk to MD,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+DRSPLTY_M18,Outpatient Visits,2021,OPAT doctor's specialty,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+VSTCTGRY,Outpatient Visits,2021,Category of care,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+LABTEST_M18,Outpatient Visits,2021,Lab tests,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+SONOGRAM_M18,Outpatient Visits,2021,Sonogram or ultrasound,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+XRAYS_M18,Outpatient Visits,2021,X-rays,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+MRI_M18,Outpatient Visits,2021,MRI/Catscan,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+EKG_M18,Outpatient Visits,2021,"EKG, EEG or ECG",H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+SURGPROC,Outpatient Visits,2021,Surgical procedure,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+MEDPRESC,Outpatient Visits,2021,Medicine prescribed,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPXP21X,Outpatient Visits,2021,Total Expenditure,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPTC21X,Outpatient Visits,2021,Total Charge,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPFXP21X,Outpatient Visits,2021,Total Facility Exp,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPDXP21X,Outpatient Visits,2021,Total Doctor Exp,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPFSF21X,Outpatient Visits,2021,Facility: Self/Family,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPFMR21X,Outpatient Visits,2021,Facility: Medicare,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+OPDSF21X,Outpatient Visits,2021,Doctor: Self/Family,H229F,data/4 Outpatient Visits/H229F/schema.txt,False,
+PERWT21F,Outpatient Visits,2021,Expenditure file person weight,H229F,data/4 Outpatient Visits/H229F/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Outpatient Visits,2021,Variance estimation stratum,H229F,data/4 Outpatient Visits/H229F/schema.txt,True,Variance estimation stratum
+VARPSU,Outpatient Visits,2021,Variance estimation PSU,H229F,data/4 Outpatient Visits/H229F/schema.txt,True,Variance estimation PSU
+DUPERSID,Outpatient Visits,2019,Sample Person ID,H213F,data/4 Outpatient Visits/H213F/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Outpatient Visits,2019,Event ID,H213F,data/4 Outpatient Visits/H213F/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Outpatient Visits,2019,Event Round Number,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+PANEL,Outpatient Visits,2019,Panel Number,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+FFEEIDX,Outpatient Visits,2019,Flat Fee ID,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPDATEYR,Outpatient Visits,2019,Event date - year,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPDATEMM,Outpatient Visits,2019,Event date - month,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+SEEDOC_M18,Outpatient Visits,2019,Did person talk to MD,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+DRSPLTY_M18,Outpatient Visits,2019,OPAT doctor's specialty,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+MEDPTYPE_M18,Outpatient Visits,2019,Type of medical person,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+VSTCTGRY,Outpatient Visits,2019,Category of care,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+VSTRELCN_M18,Outpatient Visits,2019,Visit related to spec cond,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+LABTEST_M18,Outpatient Visits,2019,Lab tests,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+SONOGRAM_M18,Outpatient Visits,2019,Sonogram or ultrasound,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+XRAYS_M18,Outpatient Visits,2019,X-rays,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+MRI_M18,Outpatient Visits,2019,MRI/Catscan,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+EKG_M18,Outpatient Visits,2019,"EKG, EEG or ECG",H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+RCVVAC_M18,Outpatient Visits,2019,Received vaccination,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+SURGPROC,Outpatient Visits,2019,Surgical procedure,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+MEDPRESC,Outpatient Visits,2019,Medicine prescribed,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPXP19X,Outpatient Visits,2019,Total Expenditure,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPTC19X,Outpatient Visits,2019,Total Charge,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPFXP19X,Outpatient Visits,2019,Total Facility Exp,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPDXP19X,Outpatient Visits,2019,Total Doctor Exp,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPFSF19X,Outpatient Visits,2019,Facility: Self/Family,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPFMR19X,Outpatient Visits,2019,Facility: Medicare,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+OPDSF19X,Outpatient Visits,2019,Doctor: Self/Family,H213F,data/4 Outpatient Visits/H213F/schema.txt,False,
+PERWT19F,Outpatient Visits,2019,Expenditure file person weight,H213F,data/4 Outpatient Visits/H213F/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Outpatient Visits,2019,Variance estimation stratum,H213F,data/4 Outpatient Visits/H213F/schema.txt,True,Variance estimation stratum
+VARPSU,Outpatient Visits,2019,Variance estimation PSU,H213F,data/4 Outpatient Visits/H213F/schema.txt,True,Variance estimation PSU
+DUPERSID,Emergency Room Visits,2018,Sample Person ID,H206E,data/5 Emergency Room Visits/H206E/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Emergency Room Visits,2018,Event ID,H206E,data/5 Emergency Room Visits/H206E/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Emergency Room Visits,2018,Event ID for hospital stay,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+EVENTRN,Emergency Room Visits,2018,Event Round Number,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+PANEL,Emergency Room Visits,2018,Panel Number,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+FFEEIDX,Emergency Room Visits,2018,Flat Fee ID,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERDATEYR,Emergency Room Visits,2018,Event date - year,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERDATEMM,Emergency Room Visits,2018,Event date - month,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+VSTCTGRY,Emergency Room Visits,2018,Category of care,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+VSTRELCN,Emergency Room Visits,2018,Visit related to spec cond,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+LABTEST_M18,Emergency Room Visits,2018,Lab test,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+SONOGRAM_M18,Emergency Room Visits,2018,Sonogram or ultrsd,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+XRAYS_M18,Emergency Room Visits,2018,X-rays,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+MRI_M18,Emergency Room Visits,2018,MRI/Catscan,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+EKG_M18,Emergency Room Visits,2018,"EKG, EEG or ECG",H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+RCVVAC_M18,Emergency Room Visits,2018,Received vaccination,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+SURGPROC,Emergency Room Visits,2018,Surgical procedure,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+MEDPRESC,Emergency Room Visits,2018,Medicine prescribed,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERXP18X,Emergency Room Visits,2018,Total Expenditure,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERTC18X,Emergency Room Visits,2018,Total Charge,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERFXP18X,Emergency Room Visits,2018,Total Facility Exp,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERDXP18X,Emergency Room Visits,2018,Total Doctor Exp,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERFSF18X,Emergency Room Visits,2018,Facility: Self/Family,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERFMR18X,Emergency Room Visits,2018,Facility: Medicare,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+ERDSF18X,Emergency Room Visits,2018,Doctor: Self/Family,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+IMPFLAG,Emergency Room Visits,2018,Imputation status,H206E,data/5 Emergency Room Visits/H206E/schema.txt,False,
+PERWT18F,Emergency Room Visits,2018,Expenditure file person weight,H206E,data/5 Emergency Room Visits/H206E/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Emergency Room Visits,2018,Variance estimation stratum,H206E,data/5 Emergency Room Visits/H206E/schema.txt,True,Variance estimation stratum
+VARPSU,Emergency Room Visits,2018,Variance estimation PSU,H206E,data/5 Emergency Room Visits/H206E/schema.txt,True,Variance estimation PSU
+DUPERSID,Emergency Room Visits,2021,Sample Person ID,H229E,data/5 Emergency Room Visits/H229E/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Emergency Room Visits,2021,Event ID,H229E,data/5 Emergency Room Visits/H229E/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Emergency Room Visits,2021,Event ID for hospital stay,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+EVENTRN,Emergency Room Visits,2021,Event Round Number,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+PANEL,Emergency Room Visits,2021,Panel Number,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+FFEEIDX,Emergency Room Visits,2021,Flat Fee ID,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+MPCDATA,Emergency Room Visits,2021,MPC data flag,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERDATEYR,Emergency Room Visits,2021,Event date - year,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERDATEMM,Emergency Room Visits,2021,Event date - month,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+VSTCTGRY,Emergency Room Visits,2021,Category of care,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+VSTRELCN,Emergency Room Visits,2021,Visit related to spec cond,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+LABTEST_M18,Emergency Room Visits,2021,Lab test,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+SONOGRAM_M18,Emergency Room Visits,2021,Sonogram or ultrsd,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+XRAYS_M18,Emergency Room Visits,2021,X-rays,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+MRI_M18,Emergency Room Visits,2021,MRI/Catscan,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+EKG_M18,Emergency Room Visits,2021,"EKG, EEG or ECG",H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+RCVVAC_M18,Emergency Room Visits,2021,Received vaccination,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+SURGPROC,Emergency Room Visits,2021,Surgical procedure,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+MEDPRESC,Emergency Room Visits,2021,Medicine prescribed,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERXP21X,Emergency Room Visits,2021,Total Expenditure,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERTC21X,Emergency Room Visits,2021,Total Charge,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERFXP21X,Emergency Room Visits,2021,Total Facility Exp,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERDXP21X,Emergency Room Visits,2021,Total Doctor Exp,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERFSF21X,Emergency Room Visits,2021,Facility: Self/Family,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERFMR21X,Emergency Room Visits,2021,Facility: Medicare,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+ERDSF21X,Emergency Room Visits,2021,Doctor: Self/Family,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+IMPFLAG,Emergency Room Visits,2021,Imputation status,H229E,data/5 Emergency Room Visits/H229E/schema.txt,False,
+PERWT21F,Emergency Room Visits,2021,Expenditure file person weight,H229E,data/5 Emergency Room Visits/H229E/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Emergency Room Visits,2021,Variance estimation stratum,H229E,data/5 Emergency Room Visits/H229E/schema.txt,True,Variance estimation stratum
+VARPSU,Emergency Room Visits,2021,Variance estimation PSU,H229E,data/5 Emergency Room Visits/H229E/schema.txt,True,Variance estimation PSU
+DUPERSID,Emergency Room Visits,2019,Sample Person ID,H213E,data/5 Emergency Room Visits/H213E/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Emergency Room Visits,2019,Event ID,H213E,data/5 Emergency Room Visits/H213E/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Emergency Room Visits,2019,Event ID for hospital stay,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+EVENTRN,Emergency Room Visits,2019,Event Round Number,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+PANEL,Emergency Room Visits,2019,Panel Number,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+FFEEIDX,Emergency Room Visits,2019,Flat Fee ID,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+MPCDATA,Emergency Room Visits,2019,MPC data flag,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERDATEYR,Emergency Room Visits,2019,Event date - year,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERDATEMM,Emergency Room Visits,2019,Event date - month,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+VSTCTGRY,Emergency Room Visits,2019,Category of care,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+VSTRELCN,Emergency Room Visits,2019,Visit related to spec cond,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+LABTEST_M18,Emergency Room Visits,2019,Lab test,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+SONOGRAM_M18,Emergency Room Visits,2019,Sonogram or ultrsd,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+XRAYS_M18,Emergency Room Visits,2019,X-rays,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+MRI_M18,Emergency Room Visits,2019,MRI/Catscan,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+EKG_M18,Emergency Room Visits,2019,"EKG, EEG or ECG",H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+RCVVAC_M18,Emergency Room Visits,2019,Received vaccination,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+SURGPROC,Emergency Room Visits,2019,Surgical procedure,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+MEDPRESC,Emergency Room Visits,2019,Medicine prescribed,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERXP19X,Emergency Room Visits,2019,Total Expenditure,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERTC19X,Emergency Room Visits,2019,Total Charge,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERFXP19X,Emergency Room Visits,2019,Total Facility Exp,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERDXP19X,Emergency Room Visits,2019,Total Doctor Exp,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERFSF19X,Emergency Room Visits,2019,Facility: Self/Family,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERFMR19X,Emergency Room Visits,2019,Facility: Medicare,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+ERDSF19X,Emergency Room Visits,2019,Doctor: Self/Family,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+IMPFLAG,Emergency Room Visits,2019,Imputation status,H213E,data/5 Emergency Room Visits/H213E/schema.txt,False,
+PERWT19F,Emergency Room Visits,2019,Expenditure file person weight,H213E,data/5 Emergency Room Visits/H213E/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Emergency Room Visits,2019,Variance estimation stratum,H213E,data/5 Emergency Room Visits/H213E/schema.txt,True,Variance estimation stratum
+VARPSU,Emergency Room Visits,2019,Variance estimation PSU,H213E,data/5 Emergency Room Visits/H213E/schema.txt,True,Variance estimation PSU
+DUPERSID,Emergency Room Visits,2022,Sample Person ID,H239E,data/5 Emergency Room Visits/H239E/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Emergency Room Visits,2022,Event ID,H239E,data/5 Emergency Room Visits/H239E/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Emergency Room Visits,2022,Event ID for hospital stay,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+EVENTRN,Emergency Room Visits,2022,Event Round Number,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+PANEL,Emergency Room Visits,2022,Panel Number,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+FFEEIDX,Emergency Room Visits,2022,Flat Fee ID,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+MPCDATA,Emergency Room Visits,2022,MPC data flag,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERDATEYR,Emergency Room Visits,2022,Event date - year,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERDATEMM,Emergency Room Visits,2022,Event date - month,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+VSTCTGRY,Emergency Room Visits,2022,Category of care,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+VSTRELCN,Emergency Room Visits,2022,Visit related to spec cond,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+LABTEST_M18,Emergency Room Visits,2022,Lab test,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+SONOGRAM_M18,Emergency Room Visits,2022,Sonogram or ultrsd,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+XRAYS_M18,Emergency Room Visits,2022,X-rays,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+MRI_M18,Emergency Room Visits,2022,MRI/Catscan,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+EKG_M18,Emergency Room Visits,2022,"EKG, EEG or ECG",H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+RCVVAC_M18,Emergency Room Visits,2022,Received vaccination,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+SURGPROC,Emergency Room Visits,2022,Surgical procedure,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+MEDPRESC,Emergency Room Visits,2022,Medicine prescribed,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERXP22X,Emergency Room Visits,2022,Total Expenditure,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERTC22X,Emergency Room Visits,2022,Total Charge,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERFXP22X,Emergency Room Visits,2022,Total Facility Exp,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERDXP22X,Emergency Room Visits,2022,Total Doctor Exp,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERFSF22X,Emergency Room Visits,2022,Facility: Self/Family,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERFMR22X,Emergency Room Visits,2022,Facility: Medicare,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+ERDSF22X,Emergency Room Visits,2022,Doctor: Self/Family,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+IMPFLAG,Emergency Room Visits,2022,Imputation status,H239E,data/5 Emergency Room Visits/H239E/schema.txt,False,
+PERWT22F,Emergency Room Visits,2022,Expenditure file person weight,H239E,data/5 Emergency Room Visits/H239E/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Emergency Room Visits,2022,Variance estimation stratum,H239E,data/5 Emergency Room Visits/H239E/schema.txt,True,Variance estimation stratum
+VARPSU,Emergency Room Visits,2022,Variance estimation PSU,H239E,data/5 Emergency Room Visits/H239E/schema.txt,True,Variance estimation PSU
+DUPERSID,Prescribed Medicines,2022,Sample Person ID,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,True,"Person identifier, primary join key across all files"
+RXRECIDX,Prescribed Medicines,2022,Record ID,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+LINKIDX,Prescribed Medicines,2022,Link Identifier,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,True,"Link identifier, specifically for medication linkage"
+DRUGIDX,Prescribed Medicines,2022,Drug ID,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+PURCHRD,Prescribed Medicines,2022,Round Number,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+PANEL,Prescribed Medicines,2022,Panel Number,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXNAME,Prescribed Medicines,2022,Medicine Name (Imputed),H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXDRGNAM,Prescribed Medicines,2022,Multum Medicine Name,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXNDC,Prescribed Medicines,2022,National Drug Code,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXQUANTY,Prescribed Medicines,2022,Quantity Dispensed,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXFORM,Prescribed Medicines,2022,Dosage Form,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXSTRENG,Prescribed Medicines,2022,Dosage Strength,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXDAYSUP,Prescribed Medicines,2022,Days Supplied,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXBEGYRX,Prescribed Medicines,2022,Year First Used,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+DIABEQUIP,Prescribed Medicines,2022,Diabetic Equipment,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+PREGCAT,Prescribed Medicines,2022,Pregnancy Category,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXXP22X,Prescribed Medicines,2022,Total Expenditure,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXSF22X,Prescribed Medicines,2022,Self/Family (Out-of-Pocket),H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXMR22X,Prescribed Medicines,2022,Medicare,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXMD22X,Prescribed Medicines,2022,Medicaid,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXPV22X,Prescribed Medicines,2022,Private Insurance,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+IMPFLAG,Prescribed Medicines,2022,Imputation status,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+PCIMPFLG,Prescribed Medicines,2022,Pharmacy Match Type,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+INPCFLG,Prescribed Medicines,2022,Record in Pharmacy Comp,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+RXFLG,Prescribed Medicines,2022,NDC Imputation Source,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,False,
+PERWT22F,Prescribed Medicines,2022,Final person-level weight,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Prescribed Medicines,2022,Variance estimation stratum,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,True,Variance estimation stratum
+VARPSU,Prescribed Medicines,2022,Variance estimation PSU,H239A,data/6 Internal versions of the Prescribed Medicines/H239A/schema.txt,True,Variance estimation PSU
+DUPERSID,Prescribed Medicines,2018,Sample Person ID,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,True,"Person identifier, primary join key across all files"
+RXRECIDX,Prescribed Medicines,2018,Record ID,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+LINKIDX,Prescribed Medicines,2018,Link Identifier,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,True,"Link identifier, specifically for medication linkage"
+DRUGIDX,Prescribed Medicines,2018,Drug ID,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+PURCHRD,Prescribed Medicines,2018,Round Number,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+PANEL,Prescribed Medicines,2018,Panel Number,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXNAME,Prescribed Medicines,2018,Medicine Name (Imputed),H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXDRGNAM,Prescribed Medicines,2018,Multum Medicine Name,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXNDC,Prescribed Medicines,2018,National Drug Code,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXQUANTY,Prescribed Medicines,2018,Quantity Dispensed,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXFORM,Prescribed Medicines,2018,Dosage Form,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXSTRENG,Prescribed Medicines,2018,Dosage Strength,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXDAYSUP,Prescribed Medicines,2018,Days Supplied,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXBEGYRX,Prescribed Medicines,2018,Year First Used,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+DIABEQUIP,Prescribed Medicines,2018,Diabetic Equipment,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+PREGCAT,Prescribed Medicines,2018,Pregnancy Category,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXXP18X,Prescribed Medicines,2018,Total Expenditure,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXSF18X,Prescribed Medicines,2018,Self/Family (Out-of-Pocket),H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXMR18X,Prescribed Medicines,2018,Medicare,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXMD18X,Prescribed Medicines,2018,Medicaid,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+RXPV18X,Prescribed Medicines,2018,Private Insurance,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+IMPFLAG,Prescribed Medicines,2018,Imputation status,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+PCIMPFLG,Prescribed Medicines,2018,PC to HC Match Type,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+INPCFLG,Prescribed Medicines,2018,Record in Pharmacy Comp,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,False,
+PERWT18F,Prescribed Medicines,2018,Expenditure file person weight,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Prescribed Medicines,2018,Variance estimation stratum,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,True,Variance estimation stratum
+VARPSU,Prescribed Medicines,2018,Variance estimation PSU,H206A,data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt,True,Variance estimation PSU
+DUPERSID,Prescribed Medicines,2021,Sample Person ID,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,True,"Person identifier, primary join key across all files"
+RXRECIDX,Prescribed Medicines,2021,Record ID,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+LINKIDX,Prescribed Medicines,2021,Link Identifier,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,True,"Link identifier, specifically for medication linkage"
+DRUGIDX,Prescribed Medicines,2021,Drug ID,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+PURCHRD,Prescribed Medicines,2021,Round Number,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+PANEL,Prescribed Medicines,2021,Panel Number,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXNAME,Prescribed Medicines,2021,Medicine Name (Imputed),H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXDRGNAM,Prescribed Medicines,2021,Multum Medicine Name,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXNDC,Prescribed Medicines,2021,National Drug Code,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXQUANTY,Prescribed Medicines,2021,Quantity Dispensed,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXFORM,Prescribed Medicines,2021,Dosage Form,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXSTRENG,Prescribed Medicines,2021,Dosage Strength,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXDAYSUP,Prescribed Medicines,2021,Days Supplied,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXBEGYRX,Prescribed Medicines,2021,Year First Used,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+DIABEQUIP,Prescribed Medicines,2021,Diabetic Equipment,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+PREGCAT,Prescribed Medicines,2021,Pregnancy Category,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXXP21X,Prescribed Medicines,2021,Total Expenditure,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXSF21X,Prescribed Medicines,2021,Self/Family (Out-of-Pocket),H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXMR21X,Prescribed Medicines,2021,Medicare,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXMD21X,Prescribed Medicines,2021,Medicaid,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXPV21X,Prescribed Medicines,2021,Private Insurance,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+IMPFLAG,Prescribed Medicines,2021,Imputation status,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+PCIMPFLG,Prescribed Medicines,2021,Pharmacy Match Type,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+INPCFLG,Prescribed Medicines,2021,Record in Pharmacy Comp,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+RXFLG,Prescribed Medicines,2021,NDC Imputation Source,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,False,
+PERWT21F,Prescribed Medicines,2021,Final person-level weight,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Prescribed Medicines,2021,Variance estimation stratum,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,True,Variance estimation stratum
+VARPSU,Prescribed Medicines,2021,Variance estimation PSU,H229A,data/6 Internal versions of the Prescribed Medicines/H229A/schema.txt,True,Variance estimation PSU
+DUPERSID,Prescribed Medicines,2019,Sample Person ID,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,True,"Person identifier, primary join key across all files"
+RXRECIDX,Prescribed Medicines,2019,Record ID,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+LINKIDX,Prescribed Medicines,2019,Link Identifier,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,True,"Link identifier, specifically for medication linkage"
+DRUGIDX,Prescribed Medicines,2019,Drug ID,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+PURCHRD,Prescribed Medicines,2019,Round Number,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+PANEL,Prescribed Medicines,2019,Panel Number,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXNAME,Prescribed Medicines,2019,Medicine Name (Imputed),H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXDRGNAM,Prescribed Medicines,2019,Multum Medicine Name,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXNDC,Prescribed Medicines,2019,National Drug Code,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXQUANTY,Prescribed Medicines,2019,Quantity Dispensed,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXFORM,Prescribed Medicines,2019,Dosage Form,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXSTRENG,Prescribed Medicines,2019,Dosage Strength,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXDAYSUP,Prescribed Medicines,2019,Days Supplied,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXBEGYRX,Prescribed Medicines,2019,Year First Used,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+DIABEQUIP,Prescribed Medicines,2019,Diabetic Equipment,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+PREGCAT,Prescribed Medicines,2019,Pregnancy Category,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXXP19X,Prescribed Medicines,2019,Total Expenditure,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXSF19X,Prescribed Medicines,2019,Self/Family,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXMR19X,Prescribed Medicines,2019,Medicare,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXMD19X,Prescribed Medicines,2019,Medicaid,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+RXPV19X,Prescribed Medicines,2019,Private Insurance,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+IMPFLAG,Prescribed Medicines,2019,Imputation status,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+PCIMPFLG,Prescribed Medicines,2019,Pharmacy Match Type,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,False,
+PERWT19F,Prescribed Medicines,2019,Final person-level weight,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Prescribed Medicines,2019,Variance estimation stratum,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,True,Variance estimation stratum
+VARPSU,Prescribed Medicines,2019,Variance estimation PSU,H213A,data/6 Internal versions of the Prescribed Medicines/H213A/schema.txt,True,Variance estimation PSU
+DUPERSID,Hospital Inpatient Stays,2021,Sample Person ID,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Hospital Inpatient Stays,2021,Event ID,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Hospital Inpatient Stays,2021,Event ID for ER visit,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+EVENTRN,Hospital Inpatient Stays,2021,Event Round Number,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+PANEL,Hospital Inpatient Stays,2021,Panel Number,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+FFEEIDX,Hospital Inpatient Stays,2021,Flat Fee ID,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+MPCDATA,Hospital Inpatient Stays,2021,MPC Data Flag,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+NUMNIGHX,Hospital Inpatient Stays,2021,Number of nights,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+EMERROOM,Hospital Inpatient Stays,2021,Stay began with ER visit,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+RSNINHOS,Hospital Inpatient Stays,2021,Reason entered hospital,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+ANYOPER,Hospital Inpatient Stays,2021,Operations/Surgeries performed,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+DSCHPMED,Hospital Inpatient Stays,2021,Meds prescribed at discharge,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPXP21X,Hospital Inpatient Stays,2021,Total Expenditure,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPTC21X,Hospital Inpatient Stays,2021,Total Charge,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPFXP21X,Hospital Inpatient Stays,2021,Total Facility Exp,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPDXP21X,Hospital Inpatient Stays,2021,Total Doctor Exp,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPFSF21X,Hospital Inpatient Stays,2021,Facility: Self/Family,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPFMR21X,Hospital Inpatient Stays,2021,Facility: Medicare,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IPDSF21X,Hospital Inpatient Stays,2021,Doctor: Self/Family,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+IMPFLAG,Hospital Inpatient Stays,2021,Imputation status,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,False,
+PERWT21F,Hospital Inpatient Stays,2021,Expenditure file person weight,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Hospital Inpatient Stays,2021,Variance estimation stratum,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,True,Variance estimation stratum
+VARPSU,Hospital Inpatient Stays,2021,Variance estimation PSU,H229D,data/7 Hospital Inpatient Stays/H229D/schema.txt,True,Variance estimation PSU
+DUPERSID,Hospital Inpatient Stays,2018,Sample Person ID,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Hospital Inpatient Stays,2018,Event ID,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Hospital Inpatient Stays,2018,Event ID for ER visit,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+EVENTRN,Hospital Inpatient Stays,2018,Event Round Number,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+PANEL,Hospital Inpatient Stays,2018,Panel Number,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+FFEEIDX,Hospital Inpatient Stays,2018,Flat Fee ID,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+MPCDATA,Hospital Inpatient Stays,2018,MPC Data Flag,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+NUMNIGHX,Hospital Inpatient Stays,2018,Number of nights,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+EMERROOM,Hospital Inpatient Stays,2018,Did stay begin with ER visit,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+RSNINHOS,Hospital Inpatient Stays,2018,Reason entered hospital,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+ANYOPER,Hospital Inpatient Stays,2018,Operations/Surgeries performed,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+DSCHPMED,Hospital Inpatient Stays,2018,Meds prescribed at discharge,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPXP18X,Hospital Inpatient Stays,2018,Total Expenditure,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPTC18X,Hospital Inpatient Stays,2018,Total Charge,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPFXP18X,Hospital Inpatient Stays,2018,Total Facility Exp,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPDXP18X,Hospital Inpatient Stays,2018,Total Doctor Exp,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPFSF18X,Hospital Inpatient Stays,2018,Facility: Self/Family,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPFMR18X,Hospital Inpatient Stays,2018,Facility: Medicare,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPDSF18X,Hospital Inpatient Stays,2018,Doctor: Self/Family,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IPFOR18X,Hospital Inpatient Stays,2018,Facility: Other Private,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+IMPFLAG,Hospital Inpatient Stays,2018,Imputation status,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,False,
+PERWT18F,Hospital Inpatient Stays,2018,Expenditure file person weight,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Hospital Inpatient Stays,2018,Variance estimation stratum,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,True,Variance estimation stratum
+VARPSU,Hospital Inpatient Stays,2018,Variance estimation PSU,H206D,data/7 Hospital Inpatient Stays/H206D/schema.txt,True,Variance estimation PSU
+DUPERSID,Hospital Inpatient Stays,2019,Sample Person ID,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Hospital Inpatient Stays,2019,Event ID,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Hospital Inpatient Stays,2019,Event ID for ER visit,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+EVENTRN,Hospital Inpatient Stays,2019,Event Round Number,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+PANEL,Hospital Inpatient Stays,2019,Panel Number,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+FFEEIDX,Hospital Inpatient Stays,2019,Flat Fee ID,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+MPCDATA,Hospital Inpatient Stays,2019,MPC Data Flag,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+NUMNIGHX,Hospital Inpatient Stays,2019,Number of nights,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+EMERROOM,Hospital Inpatient Stays,2019,Did stay begin with ER visit,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+RSNINHOS,Hospital Inpatient Stays,2019,Reason entered hospital,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+ANYOPER,Hospital Inpatient Stays,2019,Operations/Surgeries performed,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+DSCHPMED,Hospital Inpatient Stays,2019,Meds prescribed at discharge,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPXP19X,Hospital Inpatient Stays,2019,Total Expenditure,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPTC19X,Hospital Inpatient Stays,2019,Total Charge,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPFXP19X,Hospital Inpatient Stays,2019,Total Facility Exp,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPDXP19X,Hospital Inpatient Stays,2019,Total Doctor Exp,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPFSF19X,Hospital Inpatient Stays,2019,Facility: Self/Family,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPFMR19X,Hospital Inpatient Stays,2019,Facility: Medicare,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPDSF19X,Hospital Inpatient Stays,2019,Doctor: Self/Family,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IPFOR19X,Hospital Inpatient Stays,2019,Facility: Other Private,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+IMPFLAG,Hospital Inpatient Stays,2019,Imputation status,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,False,
+PERWT19F,Hospital Inpatient Stays,2019,Expenditure file person weight,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Hospital Inpatient Stays,2019,Variance estimation stratum,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,True,Variance estimation stratum
+VARPSU,Hospital Inpatient Stays,2019,Variance estimation PSU,H213D,data/7 Hospital Inpatient Stays/H213D/schema.txt,True,Variance estimation PSU
+DUPERSID,Hospital Inpatient Stays,2022,Sample Person ID,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Hospital Inpatient Stays,2022,Event ID,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,True,"Event identifier, links Link file to Event files"
+ERHEVIDX,Hospital Inpatient Stays,2022,Event ID for ER visit,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+EVENTRN,Hospital Inpatient Stays,2022,Event Round Number,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+PANEL,Hospital Inpatient Stays,2022,Panel Number,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+FFEEIDX,Hospital Inpatient Stays,2022,Flat Fee ID,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+MPCDATA,Hospital Inpatient Stays,2022,MPC Data Flag,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+NUMNIGHX,Hospital Inpatient Stays,2022,Number of nights,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+EMERROOM,Hospital Inpatient Stays,2022,Stay began with ER visit,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+RSNINHOS,Hospital Inpatient Stays,2022,Reason entered hospital,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+ANYOPER,Hospital Inpatient Stays,2022,Operations/Surgeries performed,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+DSCHPMED,Hospital Inpatient Stays,2022,Meds prescribed at discharge,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPXP22X,Hospital Inpatient Stays,2022,Total Expenditure,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPTC22X,Hospital Inpatient Stays,2022,Total Charge,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPFXP22X,Hospital Inpatient Stays,2022,Total Facility Exp,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPDXP22X,Hospital Inpatient Stays,2022,Total Doctor Exp,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPFSF22X,Hospital Inpatient Stays,2022,Facility: Self/Family,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPFMR22X,Hospital Inpatient Stays,2022,Facility: Medicare,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IPDSF22X,Hospital Inpatient Stays,2022,Doctor: Self/Family,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+IMPFLAG,Hospital Inpatient Stays,2022,Imputation status,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,False,
+PERWT22F,Hospital Inpatient Stays,2022,Expenditure file person weight,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Hospital Inpatient Stays,2022,Variance estimation stratum,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,True,Variance estimation stratum
+VARPSU,Hospital Inpatient Stays,2022,Variance estimation PSU,H239D,data/7 Hospital Inpatient Stays/H239D/schema.txt,True,Variance estimation PSU
+DUPERSID,Home Health,2022,Sample Person ID,H239H,data/8 Home Health/H239H/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Home Health,2022,Event ID,H239H,data/8 Home Health/H239H/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Home Health,2022,Event Round Number,H239H,data/8 Home Health/H239H/schema.txt,False,
+PANEL,Home Health,2022,Panel Number,H239H,data/8 Home Health/H239H/schema.txt,False,
+MPCELIG,Home Health,2022,MPC eligibility flag,H239H,data/8 Home Health/H239H/schema.txt,False,
+CNA_M18,Home Health,2022,Cert nurse asst,H239H,data/8 Home Health/H239H/schema.txt,False,
+NURPRACT_M18,Home Health,2022,Nurse/practr,H239H,data/8 Home Health/H239H/schema.txt,False,
+PHYSLTHP_M18,Home Health,2022,Physical therapy,H239H,data/8 Home Health/H239H/schema.txt,False,
+SOCIALW_M18,Home Health,2022,Social worker,H239H,data/8 Home Health/H239H/schema.txt,False,
+COMPANN_M18,Home Health,2022,Companion,H239H,data/8 Home Health/H239H/schema.txt,False,
+HMEMAKER_M18,Home Health,2022,Homemaker/house cleaner,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHAIDE_M18,Home Health,2022,Home health/care aide,H239H,data/8 Home Health/H239H/schema.txt,False,
+FREQCY,Home Health,2022,Provider helped every week,H239H,data/8 Home Health/H239H/schema.txt,False,
+DAYSPMO,Home Health,2022,# days / month provider came,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHDAYS,Home Health,2022,Days per month in HH,H239H,data/8 Home Health/H239H/schema.txt,False,
+VSTRELCN,Home Health,2022,Related to spec cond,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHXP22X,Home Health,2022,Total Expenditure,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHTC22X,Home Health,2022,Total Charge,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHSF22X,Home Health,2022,Self/Family,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHMR22X,Home Health,2022,Medicare,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHMD22X,Home Health,2022,Medicaid,H239H,data/8 Home Health/H239H/schema.txt,False,
+HHPV22X,Home Health,2022,Private Insurance,H239H,data/8 Home Health/H239H/schema.txt,False,
+IMPFLAG,Home Health,2022,Imputation status,H239H,data/8 Home Health/H239H/schema.txt,False,
+PERWT22F,Home Health,2022,Final person weight,H239H,data/8 Home Health/H239H/schema.txt,True,"Person weight for 2022, used for population estimates"
+VARSTR,Home Health,2022,Variance estimation stratum,H239H,data/8 Home Health/H239H/schema.txt,True,Variance estimation stratum
+VARPSU,Home Health,2022,Variance estimation PSU,H239H,data/8 Home Health/H239H/schema.txt,True,Variance estimation PSU
+DUPERSID,Home Health,2021,Sample Person ID,H229H,data/8 Home Health/H229H/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Home Health,2021,Event ID,H229H,data/8 Home Health/H229H/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Home Health,2021,Event Round Number,H229H,data/8 Home Health/H229H/schema.txt,False,
+PANEL,Home Health,2021,Panel Number,H229H,data/8 Home Health/H229H/schema.txt,False,
+MPCELIG,Home Health,2021,MPC eligibility flag,H229H,data/8 Home Health/H229H/schema.txt,False,
+SELFAGEN,Home Health,2021,Agency or self,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHTYPE,Home Health,2021,Home health event type,H229H,data/8 Home Health/H229H/schema.txt,False,
+FREQCY,Home Health,2021,Provider helped every week,H229H,data/8 Home Health/H229H/schema.txt,False,
+DAYSPMO,Home Health,2021,# days / month provider came,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHDAYS,Home Health,2021,Days per month in HH,H229H,data/8 Home Health/H229H/schema.txt,False,
+VSTRELCN,Home Health,2021,Related to spec cond,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHXP21X,Home Health,2021,Total Expenditure,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHTC21X,Home Health,2021,Total Charge,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHSF21X,Home Health,2021,Self/Family,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHMR21X,Home Health,2021,Medicare,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHMD21X,Home Health,2021,Medicaid,H229H,data/8 Home Health/H229H/schema.txt,False,
+HHPV21X,Home Health,2021,Private Insurance,H229H,data/8 Home Health/H229H/schema.txt,False,
+IMPFLAG,Home Health,2021,Imputation status,H229H,data/8 Home Health/H229H/schema.txt,False,
+PERWT21F,Home Health,2021,Final person weight,H229H,data/8 Home Health/H229H/schema.txt,True,"Person weight for 2021, used for population estimates"
+VARSTR,Home Health,2021,Variance estimation stratum,H229H,data/8 Home Health/H229H/schema.txt,True,Variance estimation stratum
+VARPSU,Home Health,2021,Variance estimation PSU,H229H,data/8 Home Health/H229H/schema.txt,True,Variance estimation PSU
+DUPERSID,Home Health,2018,Sample Person ID,H206H,data/8 Home Health/H206H/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Home Health,2018,Event ID,H206H,data/8 Home Health/H206H/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Home Health,2018,Event Round Number,H206H,data/8 Home Health/H206H/schema.txt,False,
+PANEL,Home Health,2018,Panel Number,H206H,data/8 Home Health/H206H/schema.txt,False,
+MPCELIG,Home Health,2018,MPC eligibility flag,H206H,data/8 Home Health/H206H/schema.txt,False,
+SELFAGEN,Home Health,2018,Agency or self,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHTYPE,Home Health,2018,Home health event type,H206H,data/8 Home Health/H206H/schema.txt,False,
+CNA_M18,Home Health,2018,Cert nurse asst,H206H,data/8 Home Health/H206H/schema.txt,False,
+NURPRACT_M18,Home Health,2018,Nurse/practr,H206H,data/8 Home Health/H206H/schema.txt,False,
+PHYSLTHP_M18,Home Health,2018,Physical therapy,H206H,data/8 Home Health/H206H/schema.txt,False,
+COMPANN_M18,Home Health,2018,Companion,H206H,data/8 Home Health/H206H/schema.txt,False,
+HMEMAKER_M18,Home Health,2018,Homemaker/house cleaner,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHAIDE_M18,Home Health,2018,Home health/care aide,H206H,data/8 Home Health/H206H/schema.txt,False,
+FREQCY,Home Health,2018,Provider helped every week,H206H,data/8 Home Health/H206H/schema.txt,False,
+DAYSPMO,Home Health,2018,# days / month provider came,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHDAYS,Home Health,2018,Days per month in HH,H206H,data/8 Home Health/H206H/schema.txt,False,
+VSTRELCN,Home Health,2018,Related to spec cond,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHXP18X,Home Health,2018,Total Expenditure,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHTC18X,Home Health,2018,Total Charge,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHSF18X,Home Health,2018,Self/Family,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHMR18X,Home Health,2018,Medicare,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHMD18X,Home Health,2018,Medicaid,H206H,data/8 Home Health/H206H/schema.txt,False,
+HHPV18X,Home Health,2018,Private Insurance,H206H,data/8 Home Health/H206H/schema.txt,False,
+IMPFLAG,Home Health,2018,Imputation status,H206H,data/8 Home Health/H206H/schema.txt,False,
+PERWT18F,Home Health,2018,Expenditure file person weight,H206H,data/8 Home Health/H206H/schema.txt,True,"Person weight for 2018, used for population estimates"
+VARSTR,Home Health,2018,Variance estimation stratum,H206H,data/8 Home Health/H206H/schema.txt,True,Variance estimation stratum
+VARPSU,Home Health,2018,Variance estimation PSU,H206H,data/8 Home Health/H206H/schema.txt,True,Variance estimation PSU
+DUPERSID,Home Health,2019,Sample Person ID,H213H,data/8 Home Health/H213H/schema.txt,True,"Person identifier, primary join key across all files"
+EVNTIDX,Home Health,2019,Event ID,H213H,data/8 Home Health/H213H/schema.txt,True,"Event identifier, links Link file to Event files"
+EVENTRN,Home Health,2019,Event Round Number,H213H,data/8 Home Health/H213H/schema.txt,False,
+PANEL,Home Health,2019,Panel Number,H213H,data/8 Home Health/H213H/schema.txt,False,
+MPCELIG,Home Health,2019,MPC eligibility flag,H213H,data/8 Home Health/H213H/schema.txt,False,
+SELFAGEN,Home Health,2019,Agency or self,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHTYPE,Home Health,2019,Home health event type,H213H,data/8 Home Health/H213H/schema.txt,False,
+FREQCY,Home Health,2019,Provider helped every week,H213H,data/8 Home Health/H213H/schema.txt,False,
+DAYSPMO,Home Health,2019,# days / month provider came,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHDAYS,Home Health,2019,Days per month in HH,H213H,data/8 Home Health/H213H/schema.txt,False,
+VSTRELCN,Home Health,2019,Related to spec cond,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHXP19X,Home Health,2019,Total Expenditure,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHTC19X,Home Health,2019,Total Charge,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHSF19X,Home Health,2019,Self/Family,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHMR19X,Home Health,2019,Medicare,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHMD19X,Home Health,2019,Medicaid,H213H,data/8 Home Health/H213H/schema.txt,False,
+HHPV19X,Home Health,2019,Private Insurance,H213H,data/8 Home Health/H213H/schema.txt,False,
+IMPFLAG,Home Health,2019,Imputation status,H213H,data/8 Home Health/H213H/schema.txt,False,
+PERWT19F,Home Health,2019,Final person weight,H213H,data/8 Home Health/H213H/schema.txt,True,"Person weight for 2019, used for population estimates"
+VARSTR,Home Health,2019,Variance estimation stratum,H213H,data/8 Home Health/H213H/schema.txt,True,Variance estimation stratum
+VARPSU,Home Health,2019,Variance estimation PSU,H213H,data/8 Home Health/H213H/schema.txt,True,Variance estimation PSU
+INAPPLICABLE,Full-Year Consolidated,2018,**不适用**。受访者不在该问题的逻辑路径内。,H209,data/9 Full-Year Consolidate Data/H209/schema.txt,False,
+REFUSED,Full-Year Consolidated,2018,**拒绝回答**。受访者拒绝提供信息，视为缺失。,H209,data/9 Full-Year Consolidate Data/H209/schema.txt,False,
+INAPPLICABLE,Full-Year Consolidated,2019,**不适用**。受访者不在该问题的询问逻辑内。,H216,data/9 Full-Year Consolidate Data/H216/schema.txt,False,
+REFUSED,Full-Year Consolidated,2019,**拒绝回答**。受访者主动拒绝提供信息。,H216,data/9 Full-Year Consolidate Data/H216/schema.txt,False,
+DK,Full-Year Consolidated,2019,**不知道**。受访者无法确定信息。,H216,data/9 Full-Year Consolidate Data/H216/schema.txt,False,
+INAPPLICABLE,Full-Year Consolidated,2022,**不适用**。受访者不属于该问题的逻辑跳转范围（如未满18岁不问职业）。,H243,data/9 Full-Year Consolidate Data/H243/schema.txt,False,
+REFUSED,Full-Year Consolidated,2022,**拒绝回答**。受访者主动拒绝提供信息。,H243,data/9 Full-Year Consolidate Data/H243/schema.txt,False,
+INAPPLICABLE,Full-Year Consolidated,2021,**不适用**。受访者不在该问题的逻辑路径内（如男性的分娩变量）。,H233,data/9 Full-Year Consolidate Data/H233/schema.txt,False,
+REFUSED,Full-Year Consolidated,2021,**拒绝回答**。受访者主动拒绝提供。,H233,data/9 Full-Year Consolidate Data/H233/schema.txt,False,
+DK,Full-Year Consolidated,2021,**不知道**。受访者无法确定信息。,H233,data/9 Full-Year Consolidate Data/H233/schema.txt,False,

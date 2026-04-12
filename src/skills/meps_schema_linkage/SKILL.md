@@ -12,7 +12,7 @@ description: >-
 This skill governs how raw MEPS data is discovered, loaded, and linked. It
 applies to **Phase 1** (Data Linkage & Data Dictionary) and to any later phase
 that needs to load additional raw files. All rules here operate under the
-method contract (`src/method_contract/SKILL.md`).
+method method contract (`src/method_contract/SKILL.md`).
 
 ## 1. Schema-First Protocol
 
@@ -106,6 +106,30 @@ protocol.
 6. Replace reserved codes with NaN immediately after loading.
 7. Validate that expected columns exist and contain plausible values.
 
+## 7. Canonical Stage 1 Script
+
+The file `src/skills/meps_schema_linkage/stage1_data_linkage.py` is the
+**single source of truth** for Phase 1 data loading, variable validation, and
+data dictionary generation. It contains:
+
+- `YEAR_TO_FILE_MAP` -- authoritative year/category-to-filename mapping
+- `CORE_VARIABLES` -- all core variables per category (from constraints.md §5)
+- `load_file()` / `resolve_file()` / `replace_reserved()` -- reusable helpers
+- `generate_variable_validation()` -- produces `variable_validation.csv`
+- `generate_data_dictionary()` -- produces `data_dictionary.md`
+
+**Phase 1 execution rule**: For Phase 1, the model MUST execute this script
+via `run_python` rather than writing its own data-loading code. Example:
+
+```python
+exec(open("src/skills/meps_schema_linkage/stage1_data_linkage.py").read())
+main()
+```
+
+The script writes outputs to `phase1_outputs/data/variable_validation.csv`
+and `phase1_outputs/data_dictionary.md`. Later phases may import helpers from
+this script for consistent data loading.
+
 ## Enforcement Checklist
 
 ```
@@ -118,4 +142,5 @@ MEPS Schema & Linkage Audit
 - [ ] IF2 + LINKIDX used for medication linkage (not EVNTIDX)
 - [ ] Reserved codes replaced with NaN after loading
 - [ ] EVENTYPE codes correctly identify file categories
+- [ ] Phase 1 uses canonical stage1_data_linkage.py (do not rewrite)
 ```

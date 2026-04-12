@@ -18,11 +18,11 @@ systems -- reads this file to find which skills exist and when to activate them.
 | Name | Path | Description | Trigger | Dependencies |
 |---|---|---|---|---|
 | method-contract | `src/method_contract/SKILL.md` | Non-negotiable methodology rules: linkage, weighting, definitions, phase permissions, extension governance | Always active for any analysis task | None |
-| meps-schema-linkage | `src/meps_schema_linkage/SKILL.md` | Schema-first data loading, file recognition, MEPS linkage patterns | Loading or inspecting raw MEPS data files | method-contract |
-| cholesterol-cohort-and-labeling | `src/cholesterol_cohort_labeling/SKILL.md` | Cohort construction (diagnosed/treated) and four-class treatment pattern assignment | Defining study cohort, filtering population, assigning treatment labels | method-contract, meps-schema-linkage |
-| ahrq-brief-replication | `src/ahrq_brief_replication/SKILL.md` | Replication targets for Statistical Brief #566: five objectives, five figures, matching criteria | Computing study objectives, producing figures, comparing to the brief | method-contract, cholesterol-cohort-and-labeling |
-| rwe-consistency | `src/rwe_consistency/SKILL.md` | Validation layer: correlation checks, disparity preservation, LOSO, pass/warn/fail logic | Running validation, checking fidelity, assessing replication quality | method-contract, ahrq-brief-replication |
-| rwe-extension | `src/rwe_extension/SKILL.md` | Safe extension protocol: new analyses without altering validated backbone | Adding new analyses, sensitivity checks, exploratory studies | method-contract, rwe-consistency |
+| meps-schema-linkage | `src/skills/meps_schema_linkage/SKILL.md` | Schema-first data loading, file recognition, MEPS linkage patterns | Loading or inspecting raw MEPS data files | method-contract |
+| cholesterol-cohort-and-labeling | `src/skills/cholesterol_cohort_labeling/SKILL.md` | Cohort construction (diagnosed/treated) and four-class treatment pattern assignment | Defining study cohort, filtering population, assigning treatment labels | method-contract, meps-schema-linkage |
+| ahrq-brief-replication | `src/skills/ahrq_brief_replication/SKILL.md` | Replication targets for Statistical Brief #566: five objectives, five figures, matching criteria | Computing study objectives, producing figures, comparing to the brief | method-contract, cholesterol-cohort-and-labeling |
+| rwe-consistency | `src/skills/rwe_consistency/SKILL.md` | Validation layer: correlation checks, disparity preservation, LOSO, pass/warn/fail logic | Running validation, checking fidelity, assessing replication quality | method-contract, ahrq-brief-replication |
+| rwe-extension | `src/skills/rwe_extension/SKILL.md` | Safe extension protocol: new analyses without altering validated backbone | Adding new analyses, sensitivity checks, exploratory studies | method-contract, rwe-consistency |
 
 ## Dependency Graph
 

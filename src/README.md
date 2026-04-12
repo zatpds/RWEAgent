@@ -3,21 +3,38 @@
 Methodology specification and skill modules for the MEPS high cholesterol
 treatment patterns study. These are consumed by both Cursor (via
 `.cursor/skills/` wrappers) and the Qwen-Coder-Plus agent (via the skills
-index).
+index and runner).
+
+## Layout
+
+```
+src/
+  method_contract/       # constitution -- non-negotiable methodology rules
+  skills/                # operational skills that build on the contract
+    meps_schema_linkage/
+    cholesterol_cohort_labeling/
+    ahrq_brief_replication/
+    rwe_consistency/
+    rwe_extension/
+  skills_index.md        # runtime-agnostic discovery manifest
+  README.md              # this file
+```
 
 ## Skills Index
 
 `skills_index.md` is the runtime-agnostic discovery manifest. Any agent reads
 this file to find which skills exist and when to activate them.
 
-## Skill Modules
-
-### method_contract/
+## Method Contract (`method_contract/`)
 
 Non-negotiable methodology rules: DUPERSID/CONDIDX/EVNTIDX linkage, PERWTxxF
 weighting, annualization, diagnosed/treated definitions, four treatment pattern
 classes, phase permissions, and extension governance. This is the root of the
-skill system -- all other skills inherit its constraints.
+skill system -- all other skills inherit its constraints. It sits outside
+`skills/` because it is the foundational constraint layer, not an operational
+skill.
+
+## Operational Skills (`skills/`)
 
 ### meps_schema_linkage/
 
@@ -55,12 +72,13 @@ extensions (age gradient, access interaction, access decomposition).
 ## Dependency Chain
 
 ```
-method_contract
-  └── meps_schema_linkage
-        └── cholesterol_cohort_labeling
-              └── ahrq_brief_replication
-                    └── rwe_consistency
-                          └── rwe_extension
+method_contract                  (constitution)
+  └── skills/
+        meps_schema_linkage      (data loading)
+          └── cholesterol_cohort_labeling  (cohort + labeling)
+                └── ahrq_brief_replication (objectives + figures)
+                      └── rwe_consistency  (validation)
+                            └── rwe_extension  (safe extensions)
 ```
 
 All skills inherit `method_contract`. The chain represents increasing

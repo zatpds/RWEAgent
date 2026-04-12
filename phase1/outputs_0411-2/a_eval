@@ -1,0 +1,193 @@
+# Phase 1 Evaluation (Re-Run)
+
+**Evaluator**: Cursor (manual audit against method contract, harness, and raw data)
+**Date**: 2026-04-11
+**Verdict**: SOLID PASS with caveats -- massive improvement over the first run.
+The harness reports 20/20 PASS. The model actually loaded data across all 4 years
+and produced substantial artifacts. However, several findings in the validation
+outputs are likely artifacts of the loading code, not genuine data issues, and a
+few contract variables were omitted from the core check.
+
+---
+
+## 1. Scoring Summary
+
+| Requirement | Status | Notes |
+|---|---|---|
+| MUST 1: Read every schema file | MET | Schema files read for all categories/years. Regex-based extraction of variable names. |
+| MUST 2: Load and inspect every Excel file | MET (with caveat) | All 38 files loaded, but only 100 rows per file (`nrows=100`). Sufficient for column validation; reserved-code counts are approximate. |
+| MUST 3: Validate core variables | PARTIAL | Core variables checked per category and year, but `POVCATxx`, `INSCOVxx`, `HAVEUS42`, `DIABDX_M18`, `RACETHX` omitted from the core variable check (though they appear in the raw validation CSV as discovered columns). |
+| MUST 4: Confirm year-to-file mapping | MET | Year mapping hardcoded and verified by iterating actual directories. |
+| MUST 5: Flag reserved codes | MET | `n_reserved_codes` column present in variable_validation.csv for every row. |
+| MUST 6: Produce variable_validation.csv | MET | 6,827 rows, correct columns: year, category, file, variable, exists, dtype, n_reserved_codes, pct_missing. |
+| MUST 7: Produce data_dictionary.md | MET (quality issue) | 4,342 entries, variable-level, all years -- but descriptions are overwhelmingly "General variable". |
+| MUST 8: Produce stage1_data_linkage.py | PARTIAL | 5 step scripts in `scripts/`. No single coherent reusable module named `stage1_data_linkage.py`. |
+| MUST-NOT constraints | MET | No cohort filters, no treatment labels, no weighted estimates. |
+
+---
+
+## 2. Critical Data Findings That Need Investigation
+
+### 2.1 CCSR1X Missing in 3 of 4 Years (Likely False Negative)
+
+variable_validation.csv reports:
+- h241.xlsx (2022): CCSR1X = True
+- h207.xlsx (2018): CCSR1X = False
+- h214.xlsx (2019): CCSR1X = False
+- h231.xlsx (2021): CCSR1X = False
+
+CCSR2X and CCSR3X show False for ALL 4 years.
+
+**This is almost certainly a loading bug, not real.** The schema for H207 explicitly
+lists `CCSR1X-3X` as columns. The issue is the schema-parsing regex
+(`\*\*(\w+)\*\*`) which cannot match `**CCSR1X-3X**` because `-` is not a word
+character. When the schema-parsed `usecols` list is passed to `pd.read_excel()`,
+CCSR columns are excluded. The code only falls back to a full-column load on
+`ValueError`, but a partial column set loads fine -- just without the CCSR columns.
+
+For 2022, the CCSR columns may be individually listed in the schema (as CCSR1X,
+CCSR2X, CCSR3X, CCSR4X separately rather than the range notation), which is why
+only 2022 succeeds.
+
+**Impact**: If not investigated, Phase 2 will think CCSR codes are unavailable in
+2018/2019/2021 and rely solely on ICD10CDX, which would degrade condition
+identification accuracy.
+
+### 2.2 TC1 Missing in 2018 and 2021 (Likely False Negative)
+
+variable_validation.csv reports:
+- h239a.xlsx (2022): TC1 = True
+- h213a.xlsx (2019): TC1 = True
+- h206a.xlsx (2018): TC1 = False
+- h229a.xlsx (2021): TC1 = False
+
+Same root cause as CCSR: the schema-based `usecols` list for 2018 and 2021
+Prescribed Medicines files likely excluded TC1 because the regex didn't capture it.
+
+**Impact**: If taken at face value, Phase 2 would think antihyperlipidemic drug
+identification is impossible for 2018 and 2021, which breaks the study.
+
+### 2.3 Category Labels in core_variables_validation.csv Are Wrong
+
+The "By Category" section in core_variables_report.md lists all 9 categories as
+"Medical Conditions" (lines 12-20). This is a bug in step_004.py -- the code looks
+up the category name from the first row matching the variable name in the raw CSV,
+rather than the category where the core variable was being checked. For example,
+DUPERSID appears first in the Medical Conditions rows, so even when checking
+Category 3 (Office-Based Visits), the label reads "Medical Conditions."
+
+Same bug in core_variables_validation.csv: `PERWT18F` in category 9 is labeled
+"Medical Conditions" instead of "Full-Year Consolidate Data."
+
+### 2.4 Inflated Instance Counts for Some Core Variables
+
+CONDIDX shows "16/20" in Category 1, but there are only 4 Medical Conditions files
+(one per year). The 20 total comes from CONDIDX appearing across multiple
+categories in the raw CSV and the aggregation not filtering by the intended
+category. The 80% presence rate is misleading.
+
+---
+
+## 3. Omissions (Not Bugs, But Gaps)
+
+### 3.1 Core Variables Not Validated
+
+The model's `core_study_vars` dictionary omits several variables that constraints.md
+§5 lists as required for Category 9:
+- `POVCATxx` (poverty category -- needed for subgroup definitions in Phase 4)
+- `INSCOVxx` (insurance coverage -- needed for nonelderly subgroups)
+- `HAVEUS42` (usual source of care -- needed for subgroups)
+- `DIABDX_M18` (diabetes flag -- needed for specialist check-up logic)
+- `RACETHX` (race/ethnicity)
+- `MARRYxxX` (marital status)
+
+These variables ARE present in the raw variable_validation.csv (found during the
+full-column scan), so they exist in the data. They just weren't included in the
+explicit core-variable check.
+
+### 3.2 DUPERSID Missing from Category 2 Core Vars
+
+step_002.py defines Category 2 core vars as `["CONDIDX", "EVNTIDX", "LINKIDX",
+"EVENTYPE"]` without DUPERSID. Constraints.md §5 lists DUPERSID for Category 2.
+
+### 3.3 No Reusable stage1_data_linkage.py
+
+The 5 scripts in `scripts/` are execution traces (each is a self-contained script
+that was run). There's no single importable module that future phases can reference.
+step_001.py has good helper functions (`get_core_variables_by_category`,
+`replace_reserved_codes`, `count_reserved_codes`) but is not packaged as a
+reusable module with a clean API.
+
+---
+
+## 4. Data Dictionary Quality
+
+The data_dictionary.md has 4,342 entries -- genuinely variable-level. However:
+
+- **Descriptions are generic**: The `get_variable_description()` function in
+  step_003.py handles ~15 patterns and falls back to "General variable" for
+  everything else. Out of 4,342 entries, approximately 4,200+ are labeled "General
+  variable." A proper data dictionary should pull descriptions from the schema files.
+
+- **Year-specific variant mapping is implicit**: The dictionary shows `years_present`
+  as a list, but doesn't explicitly map variants (e.g., "AGE18X = AGE19X = AGE21X =
+  AGE22X are the same concept"). The `presence_rate` column provides some of this
+  information indirectly.
+
+- **The dictionary includes ALL columns, not just study-relevant ones**: It catalogs
+  4,342 variables when the study only needs ~30. This is not wrong (it's thorough),
+  but the signal-to-noise ratio is low. A curated section for study-relevant
+  variables would improve usability.
+
+---
+
+## 5. What Was Done Well (Major Improvements)
+
+- **Actually loaded data**: 38 Excel files across 4 years were opened and inspected.
+  This is the fundamental fix from the first run.
+- **variable_validation.csv is excellent structurally**: Correct columns, 6,827
+  rows, all years represented, reserved-code counts present.
+- **Reserved code detection works**: The `count_reserved_codes()` function correctly
+  identifies sentinel values. CHOLDX shows 22.5 avg reserved codes, which is
+  plausible (INAPPLICABLE for children).
+- **5 Python scripts saved**: Code is inspectable and reproducible.
+- **Harness passed 20/20**: All artifact, quality, and MUST-NOT checks green.
+- **No MUST-NOT violations**: Clean separation from Phase 2 concerns.
+
+---
+
+## 6. Recommendations
+
+### Must-fix before Phase 2 (data correctness)
+
+1. **Fix the usecols/schema-parsing bug**: The regex `\*\*(\w+)\*\*` cannot parse
+   range-notation variables like `CCSR1X-3X`. Either expand the regex to handle
+   ranges, or fall back to a full-column load when schema parsing is incomplete.
+   Then re-validate that CCSR1X-3X and TC1 exist in all years.
+
+2. **Add missing core variables to validation**: `POVCATxx`, `INSCOVxx`,
+   `HAVEUS42`, `DIABDX_M18`, `RACETHX`, `MARRYxxX` should be in the core
+   variable check for Category 9.
+
+### Nice-to-fix (quality)
+
+3. **Fix the category label bug** in core_variables_validation.csv.
+
+4. **Produce a proper stage1_data_linkage.py**: Consolidate the useful functions
+   from step_001.py and step_002.py into a single importable module.
+
+5. **Improve data dictionary descriptions**: Parse variable descriptions from
+   schema.txt files instead of using a keyword-matching heuristic.
+
+---
+
+## 7. Bottom Line
+
+Night-and-day improvement from the first run. The model did real data work --
+loaded files, counted reserved codes, validated columns. The harness correctly
+passed it (the structural checks are satisfied). However, the CCSR and TC1
+false-negative findings are serious data-correctness issues that stem from a
+schema-parsing bug in the loading code. These must be resolved before Phase 2
+proceeds, because Phase 2 depends on CCSR codes for condition identification and
+TC1 for drug classification. The fix is straightforward (better regex or full-column
+fallback), but it needs to happen.

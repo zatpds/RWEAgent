@@ -28,26 +28,44 @@ These rules apply to **every** phase without exception:
 
 ## Phase 1 -- Data Linkage & Data Dictionary
 
-**Purpose**: load raw MEPS data, validate variable existence, establish linkage
-logic, and produce a data dictionary.
+**Purpose**: load raw MEPS data, validate variable existence across all four
+study years, establish linkage logic, and produce a data dictionary.
 
 ### MAY
 
-- Load all 9 categories of Excel files for 2018, 2019, 2021, 2022.
-- Read and parse `schema.txt` files.
-- Validate that core variables exist (`DUPERSID`, `AGExxX`, `SEX`, `POVCATxx`,
-  `INSCOVxx`, `CCSR1X`-`CCSR3X`, `ICD10CDX`, `TC1`-`TC3`, `HAVEUS42`,
-  `PERWTxxF`, `VARSTR`, `VARPSU`, `CHOLDX`, `CONDIDX`, `EVNTIDX`).
-- Build and export a data dictionary mapping variables across years.
 - Print sample rows and data quality summaries.
 - Demonstrate the three-hop linkage path with example records.
+- Produce additional exploratory reports or summaries.
 
 ### MUST
 
-- Confirm the year-to-file mapping matches the canonical table in
-  constraints.md.
-- Confirm reserved codes are present and flag columns that require cleaning.
-- Produce a variable mapping CSV and a data dictionary markdown file.
+1. **Read every schema file** -- all 36 `schema.txt` files (9+ categories × 4
+   years) must be read and parsed before loading Excel data.
+2. **Load and inspect every Excel file** -- all 38 `.xlsx` files must be opened
+   (using `usecols`) to confirm they are readable and contain the expected
+   columns. All 4 years (2018, 2019, 2021, 2022) must be covered.
+3. **Validate core variables** -- for each category and year, confirm that the
+   core variables listed in constraints.md §5 exist in the actual data:
+   `DUPERSID`, `AGExxX`, `SEX`, `POVCATxx`, `INSCOVxx`, `CCSR1X`-`CCSR3X`,
+   `ICD10CDX`, `TC1`-`TC3`, `HAVEUS42`, `PERWTxxF`, `VARSTR`, `VARPSU`,
+   `CHOLDX`, `CONDIDX`, `EVNTIDX`, `LINKIDX`, `EVENTYPE`.
+   (Each variable is checked only in the categories where it belongs.)
+4. **Confirm year-to-file mapping** -- programmatically verify that the files
+   on disk match the canonical table in constraints.md §4.
+5. **Flag reserved codes** -- for each file loaded, report which columns
+   contain values in {-1, -7, -8, -10, -15} and their frequency.
+6. **Produce `variable_validation.csv`** with the following columns:
+   `year`, `category`, `file`, `variable`, `exists` (bool),
+   `dtype`, `n_reserved_codes`, `pct_missing`.
+   Every core variable × category × year combination must have a row.
+7. **Produce `data_dictionary.md`** -- a **variable-level** dictionary (not
+   category-level). Each study-relevant variable gets its own entry with:
+   variable name, category, description, year-specific variants (e.g.,
+   `AGE18X`/`AGE19X`/`AGE21X`/`AGE22X`), value range, and reserved codes
+   observed.
+8. **Produce `stage1_data_linkage.py`** -- a reusable script that encodes the
+   file-discovery logic, schema parsing, and data-loading helpers used in this
+   phase. Future phases may reference it.
 
 ### MUST NOT
 

@@ -44,11 +44,11 @@ PHASE_PREREQUISITES = {
 }
 
 PHASE_EXPECTED_OUTPUTS = {
-    1: ["data_dictionary.md", "variable_validation.csv"],
-    2: ["stage2_cohort_data.csv", "fig1_population_by_age.png"],
-    3: ["labeled_cohort_data.csv", "treatment_pattern_summary.csv"],
-    4: ["objective1_population_size.csv"],
-    5: ["fig1_population_by_age.png"],
+    1: ["data_dictionary.md", "variable_validation.csv", "stage1_data_linkage.py"],
+    2: ["stage2_cohort_data.csv", "fig1_population_by_age.png", "stage2_cohort_construction.py"],
+    3: ["labeled_cohort_data.csv", "treatment_pattern_summary.csv", "stage3_treatment_labeling.py"],
+    4: ["objective1_population_size.csv", "stage4_study_objectives.py"],
+    5: ["fig1_population_by_age.png", "stage5_visualization.py"],
     6: ["final_analysis_report.md"],
 }
 
@@ -326,11 +326,16 @@ def load_skills() -> str:
     if SKILLS_INDEX.exists():
         parts.append("# Skills Index\n" + SKILLS_INDEX.read_text())
 
-    skills_dir = PROJECT_ROOT / "src"
-    for skill_dir in sorted(skills_dir.iterdir()):
-        skill_file = skill_dir / "SKILL.md"
-        if skill_file.exists():
-            parts.append(f"# Skill: {skill_dir.name}\n" + skill_file.read_text())
+    mc = PROJECT_ROOT / "src" / "method_contract" / "SKILL.md"
+    if mc.exists():
+        parts.append("# Skill: method_contract\n" + mc.read_text())
+
+    skills_dir = PROJECT_ROOT / "src" / "skills"
+    if skills_dir.exists():
+        for skill_dir in sorted(skills_dir.iterdir()):
+            skill_file = skill_dir / "SKILL.md"
+            if skill_file.exists():
+                parts.append(f"# Skill: {skill_dir.name}\n" + skill_file.read_text())
 
     return "\n\n---\n\n".join(parts)
 
@@ -393,6 +398,45 @@ def build_system_prompt(phase: int | None = None) -> str:
     - Annualize all weighted estimates (divide by 2 for pooled windows).
     - Save outputs to the appropriate phase directory.
     - When you finish a task, summarize what was produced and any issues found.
+
+    ## Canonical Scripts
+    Some phases have a pre-built canonical script in the skill layer. When one
+    exists, you MUST execute it via `run_python` instead of writing your own
+    data-loading code. The canonical script is tested and validated; rewriting
+    it will break the validation harness.
+
+    Phase 1 canonical script: `src/skills/meps_schema_linkage/stage1_data_linkage.py`
+    Execute it like this (via `run_python`):
+    ```
+    import subprocess, sys
+    result = subprocess.run(
+        [sys.executable, "src/skills/meps_schema_linkage/stage1_data_linkage.py"],
+        capture_output=True, text=True
+    )
+    print(result.stdout)
+    if result.stderr:
+        print(result.stderr)
+    ```
+    This script produces `phase1_outputs/data/variable_validation.csv` and
+    `phase1_outputs/data_dictionary.md`. After running it, you should read
+    the outputs and summarize what was produced. Do NOT write your own
+    variable validation or data dictionary generation code.
+
+    ## Automated Validation
+    After you finish, your outputs will be checked by an automated harness.
+    The harness verifies:
+    1. All required artifact files exist and are non-empty.
+    2. Data artifacts (CSV, markdown) have the expected structure -- e.g.,
+       `variable_validation.csv` must have columns: year, category, file,
+       variable, exists, dtype, n_reserved_codes, pct_missing.
+    3. `data_dictionary.md` must be **variable-level** (one entry per variable,
+       not one row per category). It must cover all 4 study years.
+    4. Every core variable listed in constraints.md §5 is validated in every
+       category/year where it belongs.
+    5. MUST-NOT constraints are enforced (no cohort filters, no treatment
+       labels, no weighted estimates in phases that prohibit them).
+    Produce artifacts that satisfy these checks. Use run_python to actually
+    load and inspect data -- do not write documentation from memory alone.
     """)
 
 # ---------------------------------------------------------------------------
@@ -511,6 +555,38 @@ def _summarize_args(fn_name: str, args: dict) -> str:
     return str(args)[:80]
 
 # ---------------------------------------------------------------------------
+# Post-phase harness
+# ---------------------------------------------------------------------------
+
+def _run_harness(phase: int, strict: bool = False, log_file=None) -> bool:
+    """Run the validation harness for the given phase. Returns True if passed."""
+    try:
+        from harness import validate
+    except ImportError:
+        msg = "[harness] harness.py not found -- skipping validation.\n"
+        _emit(msg, log_file)
+        return True
+
+    _emit(f"\n{'='*60}\n", log_file)
+    _emit(f"[harness] Validating Phase {phase} outputs...\n", log_file)
+
+    report = validate(phase)
+    report_path = phase_output_root(phase) / "validation_report.md"
+    report_path.write_text(report.to_markdown(), encoding="utf-8")
+
+    summary = report.summary_line()
+    _emit(f"[harness] {summary}\n", log_file)
+    _emit(f"[harness] Full report: {report_path.relative_to(PROJECT_ROOT)}\n", log_file)
+    _emit(f"{'='*60}\n", log_file)
+
+    if strict and not report.passed:
+        _emit("[harness] STRICT mode: validation failed, exiting.\n", log_file)
+        sys.exit(1)
+
+    return report.passed
+
+
+# ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 
@@ -524,6 +600,8 @@ def main():
                         help="Active phase number (1-6). Enables output routing and dependency checks.")
     parser.add_argument("--log", type=str, default=None,
                         help="Path to log file. All output is teed to this file.")
+    parser.add_argument("--strict", action="store_true",
+                        help="Run post-phase harness validation and exit non-zero on failure.")
     parser.add_argument("--config", type=str, default=str(LLM_CONFIG),
                         help="Path to llm.json config")
     args = parser.parse_args()
@@ -592,6 +670,10 @@ def main():
         _emit(f"[task] {args.task}\n\n", log_file)
         messages.append({"role": "user", "content": args.task})
         run_agent(client, model, messages, log_file=log_file)
+
+        if args.phase is not None:
+            _run_harness(args.phase, strict=args.strict, log_file=log_file)
+
         if log_file:
             log_file.close()
         return
