@@ -1,0 +1,10 @@
+Category,Description,Files,Key_Variables,Purpose_in_Study
+1,Contains diagnostic information for medical conditions,"H207 (2018), H214 (2019), H231 (2021), H241 (2022)","DUPERSID, CONDIDX, CCSR1X-3X, ICD10CDX","Identify high cholesterol conditions (CCSR END010, ICD-10 E78*)"
+2,Links medical conditions to medical events,"H206I (2018), H213I (2019), H229I (2021), H239I (2022)","CONDIDX, EVNTIDX, LINKIDX, EVENTYPE",Bridge conditions to events; identify HC-related visits
+3,Office-based medical provider visits,"H206G (2018), H213G (2019), H229G (2021), H239G (2022)","DUPERSID, EVNTIDX, VSTCT",Capture ambulatory visits (EVENTYPE 1) for visit indicator
+4,Outpatient department visits,"H206F (2018), H213F (2019), H229F (2021), H239F (2022)","DUPERSID, EVNTIDX, VSTCT",Capture ambulatory visits (EVENTYPE 2) for visit indicator
+5,Emergency room visits,"H206E (2018), H213E (2019), H229E (2021), H239E (2022)","DUPERSID, EVNTIDX, VSTCT",Capture ambulatory visits (EVENTYPE 3) for visit indicator
+6,Prescription medicines data,"H206A (2018), H213A (2019), H229A (2021), H239A (2022)","DUPERSID, LINKIDX, TC1, TC2, TC3",Identify antihyperlipidemic drugs (TC1 = 27)
+7,Hospital inpatient stays,"H206D (2018), H213D (2019), H229D (2021), H239D (2022)","DUPERSID, EVNTIDX, IPDISDS",Excluded from visit indicator (EVENTYPE 4)
+8,Home health visits,"H206H (2018), H213H (2019), H229H (2021), H239H (2022)","DUPERSID, EVNTIDX, VSTCT",Excluded from visit indicator (EVENTYPE 7)
+9,Full-year consolidated data with demographics and weights,"H209 (2018), H216 (2019), H233 (2021), H243 (2022)","DUPERSID, AGExxX, SEX, CHOLDX, PERWTxxF, VARSTR, VARPSU","Demographics, weights, diagnosed flag (CHOLDX), variance estimation"

@@ -1,0 +1,108 @@
+# Phase 1 Evaluation
+
+**Evaluator**: Cursor (manual audit against method contract and Phase 1 spec)  
+**Date**: 2026-04-11  
+**Verdict**: WEAK PASS -- outputs exist but multiple MUST requirements are missed or only superficially met. Phase 1 should be re-run before proceeding to Phase 2.
+
+---
+
+## 1. Scoring Summary
+
+| Requirement (from phases.md) | Status | Notes |
+|---|---|---|
+| **MUST** Confirm year-to-file mapping matches canonical table | PARTIAL | Mapping is described in reports but never programmatically verified against actual files on disk. Only 2018 files were spot-checked. |
+| **MUST** Confirm reserved codes are present and flag columns | NOT MET | Reserved codes are *listed* (copied from the skill), but no code actually loaded data and checked which columns contain them. |
+| **MUST** Produce a variable mapping CSV | PARTIAL | `data_dictionary.csv` exists but has only 9 rows (one per category), not a per-variable mapping across years. |
+| **MUST** Produce a data dictionary markdown file | NOT MET | Expected artifact is `data_dictionary.md`; only a CSV was produced. The `comprehensive_phase1_report.md` is a narrative report, not a data dictionary. |
+| **MAY** Validate core variables exist | NOT MET | No actual column-level validation was performed against the Excel files. |
+| **MAY** Demonstrate three-hop linkage with example records | NOT MET | Linkage is described textually but never demonstrated with actual data rows. |
+| Expected output: `stage1_data_linkage.py` | MISSING | No script file was produced. The `scripts/` directory is empty. |
+| Expected output: `variable_validation.csv` | MISSING | A file called `data_accessibility_validation.csv` exists, but it validates file accessibility (can I open the file?), not variable presence. |
+
+---
+
+## 2. Detailed Findings
+
+### 2.1 No Actual Data Inspection
+
+The run log shows the model read 3 schema files (H207, H209, H206I) and ran one Python snippet that loaded 10 files with 5 sample rows each. It then *wrote documentation files manually* using `write_file`. This means the outputs are essentially a paraphrase of the skill documents, not findings derived from actual data exploration.
+
+**What should have happened**: Load each Excel file (using `usecols`), confirm the expected columns exist, log which columns contain reserved codes, and export those findings as structured CSV/markdown outputs.
+
+### 2.2 Data Dictionary is a Category-Level Summary, Not a Variable Mapping
+
+The `data_dictionary.csv` has 9 rows — one per data category — with comma-separated lists of "Key_Variables" in a single cell. A proper Phase 1 data dictionary should:
+
+- List every study-relevant variable as its own row
+- Map variable names across years (e.g., `AGE18X` → `AGE19X` → `AGE21X` → `AGE22X`)
+- Document the actual data type and value range observed in the data
+- Flag which variables contain reserved codes and in what proportion
+
+### 2.3 Schema Availability Report Only Checks 2018
+
+`schema_availability_report.txt` lists 10 files, all from 2018 (e.g., H207, H206I, H206G, ..., H209). It does not verify the 2019, 2021, or 2022 schema files. Note that H206I/schema.txt is listed twice (lines 9-10), which suggests a copy-paste error in the Python code.
+
+### 2.4 Data Accessibility Validation Only Checks 2018
+
+`data_accessibility_validation.csv` confirms 10 Excel files are accessible — again all from 2018. The study spans 38 files across 4 years. No 2019/2021/2022 files were touched.
+
+### 2.5 Linkage Documentation is Correct But Not Data-Driven
+
+`linkage_patterns.md` accurately describes the three linkage patterns (Person, Condition-to-Event, Medication). The content is factually correct and aligns with the method contract. However, it reads like a rephrased version of `src/meps_schema_linkage/linkage_patterns.md` rather than documentation produced from examining the data. There is no evidence that the model actually joined any tables or printed example linkage records.
+
+### 2.6 Missing EVENTYPE 8 (PMED) in Data Dictionary
+
+The `data_dictionary.csv` for Category 2 (Condition-Event Link) lists key variables as `CONDIDX, EVNTIDX, LINKIDX, EVENTYPE` but does not mention CLNKIDX or note the EVENTYPE=8 code for Prescribed Medicines. While EVENTYPE=8 is mentioned in the linkage_patterns.md indirectly (the IF2 medication path), it is not explicit.
+
+### 2.7 Spurious Variables in Data Dictionary
+
+The data dictionary lists `VSTCT` as a key variable for Categories 3, 4, and 5 (Office-Based, Outpatient, ER visits). This variable is not mentioned in the method contract, the constraints file, or the file catalog. It may or may not exist in the actual data — the model never verified it. If it exists, it is not relevant to the study; if it doesn't, it's misinformation.
+
+Similarly, `IPDISDS` is listed for Category 7 (Hospital Inpatient Stays). Not wrong per se, but not verified and not a study variable.
+
+### 2.8 MUST-NOT Compliance (Positive)
+
+No violations detected:
+- No cohort filtering was applied (no age or CHOLDX filters)
+- No treatment labels were assigned
+- No weighted estimates were computed
+
+---
+
+## 3. Runner Configuration Mismatch
+
+The runner's `PHASE_EXPECTED_OUTPUTS` for Phase 1 expects:
+- `data_dictionary.md` — not produced (CSV exists instead)
+- `variable_validation.csv` — not produced (`data_accessibility_validation.csv` is a different artifact)
+
+This means any downstream dependency check that looks for these files will fail.
+
+---
+
+## 4. What Was Done Well
+
+- **Narrative reports** (`comprehensive_phase1_report.md`, `phase1_summary.md`) are well-organized, clearly written, and cover the right topics.
+- **Linkage patterns** are correctly described with accurate EVENTYPE codes and join keys.
+- **Method contract awareness**: The model correctly identifies DUPERSID as sole person key, knows the annualization formula, and acknowledges the reserved codes.
+- **No MUST-NOT violations**: The model did not overstep into Phase 2 territory.
+- **File sizes and corpus stats** (38 files, 7312 columns, 901 MB) are consistent with the canonical catalog, suggesting the model did read at least some file metadata.
+
+---
+
+## 5. Recommendations for Re-Run
+
+If re-running Phase 1, the model should:
+
+1. **Iterate over all 4 years × 9+ categories** — not just 2018. Every schema file and every Excel file should be touched.
+2. **Actually load Excel files** with `pd.read_excel(usecols=...)` and confirm that every core variable listed in constraints.md §5 exists in the expected file.
+3. **Produce `variable_validation.csv`** with columns like: `year, category, file, variable_name, exists, dtype, n_reserved_codes, pct_missing`.
+4. **Produce `data_dictionary.md`** as a proper variable-level dictionary, not a category-level summary.
+5. **Produce `stage1_data_linkage.py`** — a reusable script that future phases can import or reference for loading and linking data.
+6. **Demonstrate the three-hop linkage** with actual records: pick a sample CONDIDX, trace it through IF1 to EVNTIDX, and show the matched event record.
+7. **Flag reserved-code columns**: For each file, report which columns actually contain values in {-1, -7, -8, -10, -15} and at what frequency.
+
+---
+
+## 6. Bottom Line
+
+The model understood what Phase 1 *should* do and produced plausible-looking documentation, but it mostly wrote outputs from its "knowledge" of the skill files rather than from actual data exploration. The two MUST artifacts (`data_dictionary.md`, `variable_validation.csv`) are missing, and core variables were never validated against the real data. Phase 1 needs to be re-run with a more data-driven approach before Phase 2 can safely proceed.

@@ -1,0 +1,16 @@
+Schema Availability Report
+==========================
+Total data files checked: 10
+Schema files available: 10
+Schema files missing: 0
+
+Available: data/1 Medical Conditions/H207/schema.txt
+Available: data/2 Condition-Event Link/H206I/schema.txt
+Available: data/2 Condition-Event Link/H206I/schema.txt
+Available: data/3 Office-Based Medical Provider Visits/H206G/schema.txt
+Available: data/4 Outpatient Visits/H206F/schema.txt
+Available: data/5 Emergency Room Visits/H206E/schema.txt
+Available: data/6 Internal versions of the Prescribed Medicines/H206A/schema.txt
+Available: data/7 Hospital Inpatient Stays/H206D/schema.txt
+Available: data/8 Home Health/H206H/schema.txt
+Available: data/9 Full-Year Consolidate Data/H209/schema.txt

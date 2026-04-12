@@ -1,0 +1,11 @@
+File,Description,Exists,Size (bytes),Columns,Rows_Sampled,Status
+data/1 Medical Conditions/H207/h207.xlsx,Medical Conditions,True,12365491,28,5,Accessible
+data/2 Condition-Event Link/H206I/h206if1.xlsx,Condition-Event Link (IF1),True,12933566,6,5,Accessible
+data/2 Condition-Event Link/H206I/h206if2.xlsx,Condition-Event Link (IF2),True,1866757,6,5,Accessible
+data/3 Office-Based Medical Provider Visits/H206G/h206g.xlsx,Office-Based Visits,True,29212909,47,5,Accessible
+data/4 Outpatient Visits/H206F/h206f.xlsx,Outpatient Visits,True,3794869,60,5,Accessible
+data/5 Emergency Room Visits/H206E/h206e.xlsx,Emergency Room Visits,True,1348734,57,5,Accessible
+data/6 Internal versions of the Prescribed Medicines/H206A/h206a.xlsx,Prescribed Medicines,True,68200139,66,5,Accessible
+data/7 Hospital Inpatient Stays/H206D/h206d.xlsx,Hospital Inpatient Stays,True,636752,54,5,Accessible
+data/8 Home Health/H206H/h206h.xlsx,Home Health,True,1378214,53,5,Accessible
+data/9 Full-Year Consolidate Data/H209/h209.xlsx,Full-Year Consolidated,True,133219414,1501,5,Accessible
